@@ -1,437 +1,263 @@
 <!DOCTYPE html>
-<html lang="en" class="boot">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Curriculum Vitae — Raghav G. Jha</title>
 <meta name="description" content="Curriculum vitae of Raghav G. Jha — employment, education, honors, publications, and invited talks.">
-<meta name="color-scheme" content="light">
-<link rel="preload" as="font" type="font/woff2" href="fonts/bricolage-latin-3eafbb15.woff2" crossorigin>
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#070a12">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="js/theme.js"></script>
 <link rel="preload" as="font" type="font/woff2" href="fonts/sourceserif-latin-a15d607a.woff2" crossorigin>
-<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="preload" as="font" type="font/woff2" href="fonts/plexsans-latin-400.woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
 <link rel="stylesheet" href="css/site.css">
 <script data-goatcounter="https://rgjha.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
-
 <a class="skip" href="#main">Skip to content</a>
-<canvas id="plane" aria-hidden="true"></canvas>
+<canvas id="field" data-mode="quiet" aria-hidden="true"></canvas>
+
+<header class="topbar">
+  <a class="brand" href="index.html">
+    <svg class="mark" viewBox="0 0 22 22" aria-hidden="true"><circle class="f" cx="3" cy="3" r="1.6"/><circle class="f" cx="11" cy="3" r="1.6"/><circle class="f" cx="19" cy="3" r="1.6"/><circle class="f" cx="3" cy="11" r="1.6"/><circle class="c" cx="11" cy="11" r="2.6"/><circle class="f" cx="19" cy="11" r="1.6"/><circle class="f" cx="3" cy="19" r="1.6"/><circle class="f" cx="11" cy="19" r="1.6"/><circle class="f" cx="19" cy="19" r="1.6"/></svg>
+    <span class="name">Raghav G. Jha</span>
+  </a>
+  <nav class="topnav" aria-label="Sections">
+    <a href="#employment">Employment</a>
+    <a href="#education">Education</a>
+    <a href="#honors">Honors</a>
+    <a href="#cv-publications">Publications</a>
+    <a href="#cv-talks">Talks</a>
+    <span class="sep" aria-hidden="true"></span>
+    <a class="ext" href="index.html">Home</a>
+  </nav>
+  <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><g class="tt-sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g><path class="tt-moon" d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z"/></svg>
+  </button>
+</header>
 
 <div class="page">
-<main class="wrap cv-main" id="main" data-mood="0.85,0" style="max-width:980px;padding-block:clamp(2.5rem,6vw,4.5rem)">
-<p class="eyebrow" style="margin-bottom:0.4rem"><a href="index.html" style="color:inherit;text-decoration:none">&larr; rgjha.github.io</a></p>
+<main class="wrap inner" id="main" style="max-width:1040px">
+  <div class="page-head">
+    <a class="crumb" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>rgjha.github.io</a>
+    <h1>Curriculum Vitae</h1>
+  </div>
 
-<div class="row">
-   <div class="col-xl-8 col-lg-7 col-md-7 col-sm-6">
-      <h1 class="nowrap" style="text-align: left">Curriculum Vitae</h1>
-   </div>
-</div>
-            <div class="pl-4">
-   <p>
-      <h2>Raghav G. Jha</h2>
-      <div class="row">
-         <div class="col-xl-5 col-lg-6 col-md-7">
-         <p>
-         Assistant Research Scholar at NC State University </br>
-         </p>
-         </div>
-         <div class="col-xl-7 col-lg-6 col-md-5">
-            <p>
-            Address: 438 Riddick Hall, Raleigh, NC 27695 </br>
-            Phone:  757-940-9624</br>
-            E-mail:  raghav.govind.jha@gmail.com</br>
-            Personal webpage: <a href="https://rgjha.github.io/">https://rgjha.github.io</a>
-            </p>
-         </div>
+  <article class="cv panel rv">
+    <div class="cv-top">
+      <div>
+        <h2>Raghav G. Jha</h2>
+        <p>Assistant Research Scholar at NC State University</p>
       </div>
-   </p>
-   <p>
-   <h3>Employment</h3>
-   <ul class="nodec">
-      <li><b>September 2025&mdash;present:</b><br>
-         NC State University<br> 
-      </li>
-      <li><b>September 2022 - September 2025 </b><br>
-         Postdoc, Jefferson National Lab (JLab) <br> 
-
-      <li><b>September 2019 - August 2022 </b><br>
-         Postdoc, Perimeter Institute for Theoretical Physics<br> 
-   </ul>
-   </p>
-   <p>
-   <h3>Research interests</h3>
-   <div class="pl-4">
-   Lattice field theory, Quantum computation and information, 
-   Tensor networks, Quantum chaos, and Random matrix theory.
-   </div>
-   </p>
-   <p>
-   <h3>Education</h3>
-   <ul class="nodec">
-      <li><b>Syracuse University</b>
-         <p>
-            PhD Physics, May 2019<br />
-            Advisor: Simon Catterall<br />
-            Thesis: <em>Holography, large N, and supersymmetry on the lattice</em>
-         </p>
-      </li>
-      <li><b>Bose Institute and St. Xavier's College</b>, Kolkata, India
-         <p>M.Sc. Physics (2011&mdash;2013)</p>
-      </li>
-      <li><b>Sorbonne Universite</b>, Paris, France
-         <p> M.S Nanoscience (2010&mdash;2011)</p>
-      </li>
-      <li><b>St.Stephen's College</b>, Delhi, India
-         <p>B.Sc. (Honors) (2007&mdash;2010)</p>
-      </li>
-   </ul>
-   </p>
-   <p>
-   <h3>Honors and awards</h3>
-   <ul>
-      
-    <li> Henry Levinstein Fellowship for Outstanding Senior Graduate Student - Department of Physics, Syracuse University [USD 2000] 2017 </li> 
-   <li> College of Arts and Sciences Fellowship for best performance in introductory Graduate Courses - Syracuse University [USD 1700] 2014 </li> 
-   <li> CSIR/UGC-NET - Junior Research Fellowship (JRF) by Government of India 2013 </li> 
-  <li> Erasmus Mundus Scholarship for pursuing M.S at UPMC, University of Paris VI [EUR 12000]  2010 </li> 
-  <li> National Top 25 Students (out of 5153 students) in National Graduate Physics Examination (NGPE) conducted by Indian Association of Physics Teachers (IAPT) 2009 </li> 
- <li> KVPY (Kishore Vaigyanik Protsahan Yojana) Scholarship by Department of Science & Technology, Government of India [about USD 3500 in two years] 2008 </li> 
-<li> Merit certificate by University of Delhi (11th in the university out of about 1200 students) 2008 </li> 
- <li> NIUS (National Initiative on Undergraduate Sciences) Fellowship by Tata Institute of Fundamental Research (TIFR), Mumbai 2008 </li> 
-      
-      
-   </ul>
-   </p>
-
-   
-   <p>
-   <h3>Professional activities and Computing grants</h3>
-   <ul>
-      <li> Referee for Nature npj Quantum Information (since 2024), 
-         Physical Review Letters, Phys. Rev. A, Phys. Rev. D, and Phys. Rev. Res. 
-         (since 2020), European Physical Journal (EPJ) (since 2022), 
-         <br> IOP Machine Learning: Science & Technology (since 2021). 
-         Total papers reviewed: 11 </li>
-<li> Chair of parallel session on 'Quantum Computation and Information' in the 40th Annual Lattice conference at Fermilab, USA [1 August 2023] </li> 
-<li> Co-organizer of 'Quantum Computing Bootcamp' at Jefferson Lab, USA from June 20-30, 2023 funded by Quantum Horizons, Department of Energy (DOE). </li>
-<li> Quantum Fields and Strings Seminar Organizer at Perimeter Institute [January 2020 - March 2021] </li>
-<li> Awarded DiRAC computing grant in 2022 for approx. 24M core-hours with D. Schaich, T. Wiseman, A. Joseph </li>
-<li> Awarded USQCD computing grants of approx. 12M core-hours on Fermilab pi0 machine each year in 2017 & 2018 with S. Catterall, D. Schaich, and J. Giedt </li>
-         </ul>
-      </li>
-
-         </li>
-   </ul>
-   </p>
-
-
-
-   <p>
-   <h3>Mentoring Experience</h3>
-   <ul>
-   <li> Nikhil Kalyanapuram (Perimeter Scholar International (PSI) student at Perimeter Institute &rarr; PhD Penn State &rarr; Industry) 2019-2020 </li>
-   <li> Navdeep S. Dhindsa (PhD IISER Mohali &rarr; Postdoc at IMSc, Chennai) 2020-2023 </li>
-   <li>  Vamika Longia (PhD student at IISER Mohali) 2021-2022 </li>
-   <li>  Abhishek Samlodia (IISER Mohali &rarr; PhD candidate at Syracuse University) 2021- </li>
-   <li>  Nikhil Bansal (BS-MS IISER Mohali)  2022-2023 </li>
-   <li>  Shane Thompson (PhD University of Tennessee Knoxville &rarr; Postdoc at U.S. Naval Research Lab, Washington DC) 2023- 2024 </li>
-   <li>  Bharath Sambasivam (PhD Syracuse University &rarr; Postdoc at Virginia Tech, USA)  </li>
-   <li>  Ranadeep Roy (PhD student at The Ohio State University) </li>
-   <li>  Victor Ale (PhD student at University of Tennessee Knoxville) </li>
-   <li>  Nora Bauer (PhD student at University of Tennessee Knoxville) </li>
-
-   </ul>
-      </li>
-
-         </li>
-   </ul>
-   </p>
-
-
-
-
-
-    
-   <p>
-   <h3>Publications</h3>
-   <ul>
-
-
-   <li> Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Exci-
-   tation Spectra of 2D Quantum Magnets  <a href="https://arxiv.org/abs/2612.17286 "> (arXiv) </a> <span class="pub-authors"><strong>Authors:</strong> Arnab Bachhar, Tushar Kumar Jain, <span class="me">Raghav G. Jha</span>, Alexander Kemper, Nicholas J. Mayhall</span>
-
-   <li> 3+1 D SU(2) Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic <a href="https://arxiv.org/abs/2612.04479 "> (arXiv) </a> <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Jaber I. Taher, Bojko Bakalov, Alexander Kemper </span>
-
-
-   <li> Nonlocal magic of fermions is bounded by entanglement fluctuations and is logarithmic for free fermions <a href="https://arxiv.org/abs/2611.07003 "> (arXiv) </a> <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Dengyao Luo, Alexander Kemper, Bojko Bakalov </span>
-
-
-   <li> Non-stabilizerness and entanglement in (2+1)-dimensional SU(2) lattice gauge theory using tensor networks <a href="https://arxiv.org/abs/2609.28634 "> (arXiv) </a> <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Jaber I. Taher, M. Asad, Goksu C. Toga, Bojko Bakalov, Alexander Kemper </span>
-
-   <li> Efficient computation of real-time correlators using Pauli Propagation <a href="https://arxiv.org/abs/2607.24924 "> (arXiv) </a> <span class="pub-authors"><strong>Authors:</strong> Alexander Kemper, <span class="me">Raghav G. Jha</span>, Arnab Bachhar, Goksu C. Toga, Mariano Guerrero Perez, Nicholas J. Mayhall</span>
-
-   <li> Ground state preparation of random all-to-all Hamiltonians using ADAPT-VQE <a href="https://arxiv.org/abs/2606.18339 "> (arXiv) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> Sabhyata Gupta, Bharath Sambasivam, Sophia E. Economou, Edwin Barnes, Alexander Kemper, <span class="me">Raghav G. Jha</span></span>
-  </li>
-   <li> Magic and entanglement in 1+1-dimensional SU(2) lattice gauge theory <a href="https://arxiv.org/abs/2606.09971"> (arXiv) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Goksu C. Toga, Jaber I. Taher, Bojko Bakalov, Alexander Kemper</span>
-  </li>
-   <li> Quantum simulation of massive Thirring and Gross-Neveu models for arbitrary number of flavors (<a href="papers/h7mq-cbz4.pdf"> Phys.Rev.D. </a>) <a href="https://arxiv.org/abs/2602.22313"> (arXiv) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> Bojko Bakalov, Joao Getelina, <span class="me">Raghav G. Jha</span>, Alexander Kemper, Yuan Liu</span>
-  </li>
-   <li> Tensor renormalization group approach to critical phenomena via symmetry-twisted partition functions (<a href="papers/PhysRevD113_074502(2026).pdf"> Phys.Rev.D </a>) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> Shinichiro Akiyama, <span class="me">Raghav G. Jha</span>, Jun Maeda, Yuya Tanizaki, Judah Unmuth-Yockey</span>
-  </li> 
-   <li> Hybrid continuous-discrete-variable quantum computing: a guide to utility <a href="https://arxiv.org/abs/2511.13882"> (arXiv) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> A. F. Kemper, A. Alvertis, M. Asaduzzaman, B. N. Bakalov, D. Baron, J. Bierman, B. Burgstahler, S. Chundury, E. R. Das, J. Furches, F. Guo, <span class="me">Raghav G. Jha</span>, K. Klymko, A. Kushwaha, A. Li, A. Majumdar, C. O. Marrero, S. Mohapatra, C. Mori, F. Mueller, D. T. Popovici, T. Stavenger, M. Tirfe, N. M. Tubman, M. Zheng, H. Zhou, Y. Liu</span>
-  </li>
-   <li> On Ising model in magnetic field on the lattice <a href="https://arxiv.org/abs/2504.18744"> (arXiv) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span></span>
-  </li>
-   <li> Finite-temperature phase diagram of the Berenstein-Maldacena-Nastase matrix model on the lattice (<a href="papers/PhysRevD.111.094516.pdf"> Phys.Rev.D </a>) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Anosh Joseph, David Schaich</span>
-  </li>
-   <li> Real-Time Scattering in Ising Field Theory using Matrix Product States (<a href="papers/PhysRevRes.7.023266.pdf "> Phys.Rev.Research </a>) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Ashley Milsted, Dominik Neuenfeld, John Preskill, Pedro Vieira</span>
-  </li>
-   <li> Quantum computation of SU(2) lattice gauge theory with continuous variables (<a href="papers/JHEP06(2025)084.pdf"> JHEP </a>) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> Victor Ale, Nora Bauer, <span class="me">Raghav G. Jha</span>, Felix Ringer, George Siopsis</span>
-  </li>
-   <li> Sparsity dependence of Krylov state complexity in the SYK model (<a href="papers/PhysRevD112_046017(2025).pdf"> Phys.Rev.D </a>) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Ranadeep Roy</span>
-  </li> 
-  <li> Thermal state preparation of the SYK model using a variational quantum algorithm <a href="https://arxiv.org/abs/2406.15545"> (arXiv) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> Jack Araz, <span class="me">Raghav G. Jha</span>, Felix Ringer, Bharath Sambasivam</span>
-  </li>
-  <li> SU(2) principal chiral model with tensor renormalization group on a cubic lattice <a href="https://arxiv.org/abs/2406.10081"> (<a href="papers/PhysRevD.110.034519.pdf "> Phys.Rev.D </a>)  </a> 
-      <span class="pub-authors"><strong>Authors:</strong> Shinichiro Akiyama, <span class="me">Raghav G. Jha</span>, Judah Unmuth-Yockey</span>
-  </li>
-  <li> Phase diagram of generalized XY model using tensor renormalization group <a href="https://arxiv.org/abs/2404.17504"> 
-   (<a href="papers/PhysRevD.110.034504.pdf"> Phys.Rev.D </a>) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> Abhishek Samlodia, Vamika Longia, <span class="me">Raghav G. Jha</span>, Anosh Joseph</span>
-  </li>
-  <li> Hamiltonian simulation of minimal holographic sparsified SYK model <a href="https://arxiv.org/abs/2404.14784"> (<a href="papers/NPB_1012_2025_116815.pdf"> Nucl.Phys.B </a>) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span></span>
-  </li>
-  <li> Tensor renormalization group study of 3D principal chiral model <a href="https://arxiv.org/abs/2312.11649"> (<a href="papers/LATTICE2023_355.pdf"> POS </a>) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> Shinichiro Akiyama, <span class="me">Raghav G. Jha</span>, Judah Unmuth-Yockey</span>
-  </li>
-  <li> Nonperturbative phase diagram of two-dimensional N = (2,2) super-Yang-Mills theory <a href="https://arxiv.org/abs/2312.04980"> (<a href="papers/PhysRevD.110.054507.pdf"> Phys.Rev.D </a>) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> Navdeep S. Dhindsa, <span class="me">Raghav G. Jha</span>, Anosh Joseph, David Schaich</span>
-  </li>
-  <li> Sachdev-Ye-Kitaev model on a noisy quantum computer <a href="https://arxiv.org/abs/2311.17991"> (<a href="papers/PhysRevD.109.105002.pdf"> Phys.Rev.D </a>) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> Muhammad Asaduzzaman, <span class="me">Raghav G. Jha</span>, Bharath Sambasivam</span>
-  </li>
-  <li> Continuous variable quantum computation of the O(3) model in 1+1 dimensions <a href="https://arxiv.org/abs/2310.12512"> (<a href="papers/PhysRevA.109.052412.pdf"> Phys.Rev.A </a>) 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Felix Ringer, George Siopsis, Shane Thompson</span>
-  </li>
-  <li> Quantum computations of the O(3) model using qumodes <a href="https://arxiv.org/abs/2308.06946"> (arXiv) </a> 
-  (<a href="papers/LATTICE2023_230.pdf"> POS </a>) 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Felix Ringer, George Siopsis, Shane Thompson</span>
-  </li>
-  <li> GPU-Acceleration of Tensor Renormalization with PyTorch using CUDA <a href="https://arxiv.org/abs/2306.00358"> (arXiv) </a> (<a href="papers/CPC294(2024)108941.pdf"> Computer Phys. Comm. </a>) 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Abhishek Samlodia</span>
-  </li>
-  <li> Notes on Quantum Computation and Information <a href="https://arxiv.org/abs/2301.09679"> (arXiv) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span></span>
-  </li> 
-  <li> Supersymmetric Wilson loops on the lattice in the large $N$ limit  <a href="papers/EPJST_paper.pdf"> (EPJST) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span></span>
-  </li> 
-  <li> Non-perturbative phase structure of the bosonic BMN matrix model <a href="https://arxiv.org/abs/2201.08791"> (arXiv) </a> (<a href="papers/JHEP05(2022)169.pdf"> JHEP </a>) 
-      <span class="pub-authors"><strong>Authors:</strong> Navdeep S. Dhindsa, <span class="me">Raghav G. Jha</span>, Abhishek Samlodia, Anosh Joseph, David Schaich</span>
-  </li>
-  <li> Thermal phase structure of dimensionally reduced super-Yang--Mills <a href="https://arxiv.org/abs/2201.03097"> (arXiv) </a> (<a href="papers/LATTICE2021_187.pdf">POS</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> David Schaich, <span class="me">Raghav G. Jha</span>, Anosh Joseph</span>
-  </li>
-  <li> Tensor renormalization of three-dimensional Potts model <a href="https://arxiv.org/abs/2201.01789"> (arXiv) </a>  
-  
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span></span>
-  </li>
-  <li> Introduction to Monte Carlo for Matrix Models <a href="https://arxiv.org/abs/2111.02410"> (arXiv) </a> 
-  (<a href="papers/SciPostPhysLectNotes_46.pdf">SciPost Lecture Notes</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span></span>
-  </li>
-  <li> Large-$N$ limit of two-dimensional Yang--Mills theory with four supercharges <a href="https://arxiv.org/abs/2109.01001"> (arXiv) </a>  
-  (<a href="papers/LATTICE2021_433.pdf">POS</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> Navdeep S. Dhindsa, <span class="me">Raghav G. Jha</span>, Anosh Joseph, David Schaich</span>
-  </li>
-  <li> Tensor renormalization group study of the 3d O(2) model <a href="https://arxiv.org/abs/2105.08066"> (arXiv) </a> 
-   (<a href="papers/PhysRevD.104.094517.pdf">Phys. Rev. D</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> Jacques Bloch, <span class="me">Raghav G. Jha</span>, Robert Lohmayer, Maximilian Meister</span>
-  </li>
-  <li> Three-dimensional super-Yang-Mills theory on the lattice and dual black branes <a href="https://arxiv.org/abs/2010.00026"> (arXiv) </a>
-  (<a href="papers/PhysRevD.102.106009.pdf">Phys. Rev. D</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> Simon Catterall, Joel Giedt, <span class="me">Raghav G. Jha</span>, David Schaich, Toby Wiseman</span>
-  </li>
-  <li> Positive geometries for all scalar theories from twisted intersection theory <a href="https://arxiv.org/abs/2006.15359"> (arXiv) </a> 
-  (<a href="papers/PhysRevResearch.2.033119.pdf">Phys. Rev. Research</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> Nikhil Kalyanapuram, <span class="me">Raghav G. Jha</span></span>
-  </li> 
-  <li> Critical analysis of two-dimensional classical XY model using tensor renormalization group <a href="https://arxiv.org/abs/2004.06314"> (arXiv) </a> 
-  (<a href="papers/JStatMech2020_083203.pdf">JSTAT</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span></span>
-  </li>
-  <li> Thermal phase structure of a supersymmetric matrix model <a href="https://arxiv.org/abs/2003.01298"> (arXiv) </a>
-  (<a href="papers/LATTICE2019_069.pdf"> POS </a>) 
-      <span class="pub-authors"><strong>Authors:</strong> David Schaich, <span class="me">Raghav G. Jha</span>, Anosh Joseph</span>
-  </li>
-  <li> Finite $N$ unitary matrix models <a href="https://arxiv.org/abs/2003.00341"> (arXiv) </a> 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span></span>
-  </li>
-  <li> Tensor renormalization group study of the non-Abelian Higgs model in two dimensions <a href="https://arxiv.org/abs/1901.11443"> (arXiv) </a> (<a href="papers/PhysRevD.99.114507.pdf">Phys. Rev. D</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> Alexei Bazavov, Simon Catterall, <span class="me">Raghav G. Jha</span>, Judah Unmuth-Yockey</span>
-  </li>
-  <li> Lattice quantum gravity with scalar fields <a href="https://arxiv.org/abs/1810.09946"> (arXiv) </a>
-  (<a href="papers/LATTICE2018_043.pdf">POS</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Jack Laiho, Judah Unmuth-Yockey</span>
-  </li>
-  <li> The properties of D1-branes from lattice super-Yang-Mills theory using gauge/gravity duality <a href="https://arxiv.org/abs/1809.00797"> (arXiv) </a> (<a href="papers/LATTICE2018_308.pdf">POS</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span></span>
-  </li>
-  <li> On the removal of the trace mode in lattice $N = 4$ super Yang-Mills theory <a href="https://arxiv.org/abs/1808.04735"> (arXiv) </a> (<a href="papers/PhysRevD.98.095017.pdf">Phys. Rev. D</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> Simon Catterall, Joel Giedt, <span class="me">Raghav G. Jha</span></span>
-  </li>
-  <li> Nonperturbative study of dynamical SUSY breaking in N = (2,2) Yang-Mills theory <a href="https://arxiv.org/abs/1801.00012"> (arXiv) </a> (<a href="papers/PhysRevD.97.054504.pdf">Phys. Rev. D</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> Simon Catterall, <span class="me">Raghav G. Jha</span>, Anosh Joseph</span>
-  </li>
-  <li> Truncation of lattice $N = 4$ super Yang-Mills (<a href="papers/epjconf_lattice2018_11008.pdf"> EPJC </a>) 
-      <span class="pub-authors"><strong>Authors:</strong> Simon Catterall, Joel Giedt, <span class="me">Raghav G. Jha</span></span>
-  </li>
-  <li> Testing the holographic principle using lattice simulations <a href="https://arxiv.org/abs/1710.06398"> (arXiv) </a>
-  (<a href="papers/epjconf_lattice2018_08004.pdf"> EPJC </a>) 
-      <span class="pub-authors"><strong>Authors:</strong> <span class="me">Raghav G. Jha</span>, Simon Catterall, David Schaich, Toby Wiseman</span>
-  </li>
-  <li> Testing holography using the lattice with super-Yang-Mills theory on a 2-torus <a href="https://arxiv.org/abs/1709.07025"> (arXiv) </a> (<a href="papers/PhysRevD.97.086020.pdf">Phys. Rev. D</a>) 
-      <span class="pub-authors"><strong>Authors:</strong> Simon Catterall, <span class="me">Raghav G. Jha</span>, David Schaich, Toby Wiseman</span>
-  </li>
-</ol>
-
-</ul>
-</p>
-   
-
-   </p>
-   <p>
-   <h3>Invited Talks/Lectures</h3>
-   <ul>
-   
-<li> Probing magic and entanglement in 1+1-dimensional SU(2) Hamiltonian lattice gauge theory, Lattice 2026, University of Maryland, MD, USA -- July 28, 2026
-<li>  Quantum computation of massive four-fermion models in 1+1- dimensions for arbitrary flavor number, APS Global Summit, Denver, CO, USA -- March 18, 2026
-<li>  Classical and quantum computing for problems in physics Illinois State University, Normal, IL, USA -- February 02, 2026
-<li>  From qubits and qumodes to quantum fields: quantum information for quantum field theory Lawrence Berkeley Lab, Berkeley, CA, USA -- December 01, 2025 
-<li>  Quantum computation of random Hamiltonians Hybrid CV/DV Retreat Meeting, Friday Institute, NC State University, Raleigh, NC, USA October 13, 2025
-<li>  Quantum gravity on noisy quantum computers APS Global Summit, Anaheim, CA, USA March 17, 2025
-<li>  Probing Fundamental Physics in the Age of Quantum Information Processing, Tennessee Knoxville, USA March 13, 2025 
-<li>  Real-time scattering in Ising field theory Brookhaven National Laboratory, Upton, NY, February 13, 2025 
-<li>  Krylov complexity for quantum chaos on quantum computer, CFNS Workshop, Stony Brook University, NY, USA February 12, 2025
-<li>  Scattering in Ising field theory UC Berkeley/LBNL Nuclear Theory Seminar, Berkeley, CA, USA [Online] January 29, 2025
-<li>  Probing fundamental physics in a new era of computation University of Miami, USA January 22, 2025
- <li>  State preparation and operator growth of SYK model on IBM quantum computer 2024 workshop, Ishikawa, Japan [Online] November 17, 2024
-    <li> Thermal state preparation and dynamics of random all-to-all fermionic model (17 July, 2024) - Massachusetts Institute of Technology (MIT), C2QA meeting, Boston, USA 
-   <li> SYK model on a noisy quantum computer - dynamics and state preparation (May 07, 2024) - University
-      of Witwatersrand, South Africa (Online) 
-   <li> Introduction to tensor networks (29-30 April, 2 May 2024) - University of Pretoria, South Africa
-   <li> Quantum computing for quantum many-body systems (17 April, 2024) - William & Mary, VA, USA
-   <li> Approaches to universal quantum computing for spin and gauge models (16 April, 2024) - University of Iowa
-   <li> Random dense Hamiltonians on current noisy quantum computers (28 March, 2024) - University of Maryland
-      <li> Extracting some Physics with IBM's 127-qubit quantum processor (13 March, 2024) - Jefferson Lab
-  <li> Real-time dynamics of SYK model on a noisy quantum computer (05 March, 2024) - Workshop on 'Toward quantum simulation of gauge/gravity duality and
-    lattice gauge theory', Queen Mary University of London (Online) 
-    (<a href="talks/QML_050324.pdf">PDF</a>)
-  <li> SYK model on a noisy quantum computer (06 February, 2024) - Indian Institute of Science (IISc), Bangalore, India 
-    (<a href="talks/IISc060224.pdf">PDF</a>)
-  <li> Quantum Computation of the O(3) model using qumodes (02 August, 2023) - Lattice 2023, Fermilab, USA
-  <li> Computation with Quantum Mechanics (June 20, 2023) - Set of two lectures at Quantum Computation Bootcamp, Jefferson Lab, USA
-  <li> Can quantum computation improve our understanding of quantum fields? (June 7, 2023) - Set of two lectures at HUGS 2023 Summer School, Jefferson Lab, USA
-  <li> Non-linear sigma models using quantum computation (May 30, 2023) at C2QA Meeting, New York City, USA
-  <li> Introduction to Quantum Computing methods in Physics (April 27, 2023) at Tata Institute, Mumbai, India 
-    (Online)
-    (<a href="TIFR_270423.pdf">PDF</a>)
-  <li> Aspects of Classical and Quantum Computing of Quantum Many-Body Systems (February 10, 2023) at Ashoka University (Online)
-    (<a href="talks/Ashoka_100223.pdf">PDF</a>)
-  <li> Classical computation using tensor networks and quantum computation with qubits and qumodes (November 14, 2022) at Jefferson Lab, USA
-  <li> Application of tensor methods to real-space renormalization and real-time study of field theories (October 31, 2022) at Brookhaven National Lab, USA (Online)
-  <li>  New tools for old problems in spin and gauge models on the lattice (October 12, 2022) at IIT Hyderabad, India (Online)
-  <li>  Some old problems on the lattice using tensors (August 26, 2022) at NUMSTRINGS 2022 conference at ICTS, India
-  <li>  Introduction to Quantum Computation using QISKIT (June 21 and 22, 2022) at Rensselaer Polytechnic Institute, Troy, USA (Online) </li>
-  <li>  New approach to continuous spin models in two and three dimensions (May 17, 2022) at APTCP, Pohang, South Korea (Online) </li>
-  <li>  Holography with large matrices on the lattice (March 24, 2022) at UNAM, Mexico City, Mexico </li>
-  <li>  Large N matrix models using Monte Carlo and Bootstrap (February 22, 2022) at University of Surrey, UK (Online) </li>
-  <li>  Introduction to tensor networks and spin systems (January 11, 2022) at Azim Premji University, Bengaluru, India (Online)</li>
-
-  <li> Tensor networks and spin models (December 7, 2021) - at Indian Institute of Science Education and Research (IISER), Mohali, India (Online) (<a href="talks/IISERM_071221.pdf">PDF</a>)
-  </li>
-  <li>  Real-space tensor renormalization for spin models in three dimensions  - November 19, 2021 at Perimeter Institute</li> 
-  <li> 
-  Solving matrix models at large and finite N (June 28 and 29, 2021) - Two lectures for Summer School 2021 at Rensselaer Polytechnic Institute, USA (Online due to COVID-19 pandemic) 
-  (<a href="talks/RPI_2021_Lec1_2.pdf">PDF</a>)
-  </li>
-  <li> Holographic gauge theories on the lattice - June 23, 2021 at Dublin Institute for Advanced Studies, Dublin, Ireland (Online via Zoom due to COVID-19 pandemic) (<a href="talks/DIAS_230621.pdf">PDF</a>)</li>
-  <li> Old and  new methods for new and  old problems in Physics - March 8, 2021 at Indian Institute of Technology (IIT) Madras (Online via Zoom due to COVID-19 pandemic) (<a href="talks/Collo_IITM.pdf">PDF</a>)</li> 
-  <li> Probing holographic dualities with lattice supersymmetric Yang-Mills theories - February 25, 2021 at Massachusetts Institute of Technology (Online via Zoom due to COVID-19 pandemic) (<a href="talks/MIT_v2.pdf">PDF</a>) (<a href="http://y2u.be/fO8A18uwYIM">YouTube</a>) </li>
-  <li> New tool for old problems - Tensor network approach to spin models and gauge theories - October 14, 2020 at University of Liverpool, UK (Online via Zoom due to COVID-19 pandemic) (<a href="talks/Seminar_v2.pdf">PDF</a>)</li>
-  <li> Tensor Networks: Algorithm & Applications - June 10 and 11, 2020 - Two lectures [1.5 hours each] for CyberTraining Summer School 2020 at Rensselaer Polytechnic Institute, USA (Online due to COVID-19 pandemic) (<a href="talks/cs2020.pdf">PDF</a>)</li>
-  <li> Holographic aspects of supersymmetric gauge theories - October 4, 2019 - Perimeter Institute</li>
-  <li> Numerical Approaches to Holography - August 28, 2019 - Seminar at Ashoka University, Sonipat, India (<a href="talks/Ashoka280819.pdf">PDF</a>)</li>
-  <li> Numerical Approaches to Holography - August 08, 2019 - Seminar at Indian Institute of Science Education and Research (IISER), Mohali, India</li>
-  <li> Holography, large N, and supersymmetry on the lattice - April 02, 2019 - Ph.D. Defense talk (<a href="talks/talk_v1_phd.pdf">PDF</a>)</li>
-  <li> Fundamentals of Quantum Entropy - March 29, 2019</li>
-  <li> Holographic dualities and tensor renormalization group study of gauge theories - March 11, 2019 - Interdisciplinary Quantum Fields and Strings + Tensor Networks Initiative invited talk at Perimeter Institute (<a href="talks/PI_2019.pdf">PDF</a>) (<a href="https://www.perimeterinstitute.ca/videos/interdisciplinary-seminar-holographic-dualities-and-tensor-renormalization-group-study-gauge">PIRSA</a>) </li>
-  <li> Matrix Models - December 7, 2018 - Theory HEP Group talk at Syracuse University</li>
-  <li> Lattice gravity and scalar fields - July 23, 2018 at Annual Lattice Conference 2018, Michigan, USA (<a href="talks/edt.pdf">PDF</a>) </li>
-  <li> Supersymmetry breaking and gauge/gravity duality on the lattice - April 06, 2018 - Lattice beyond Standard Model 2018 at UC Boulder, Colorado (<a href="talks/lbsm18_jha.pdf">PDF</a>) </li> 
-  <li> Large $N$ gauge theories - March 09, 2018 - Theory HEP Group talk at Syracuse University </li>
-  <li> Recent results from lattice supersymmetry in d < 4 dimensions - January 31, 2018 - NUMSTRINGS I conference at ICTS, Bangalore
-  (<a href="talks/talk_ICTS_v1.pdf">PDF</a>) (<a href="https://www.youtube.com/watch?v=Zey6DAEiw0c">YouTube</a>)  </li>   
-  <li> Testing gauge/gravity duality using lattice simulations - July 22, 2017 at Annual Lattice Conference 2017 , Granada, Spain (<a href="talks/lattice2017_rgjha.pdf">PDF</a>) </li> 
-  <li> Testing holography through lattice simulations - April 04, 2017 at Quantum Gravity, String theory, and Holography conference at Yukawa Institute for Theoretical Physics, Kyoto, Japan (<a href="talks/kyoto_v1.pdf">PDF</a>) </li>
-  <li> Maximally supersymmetric Yang-Mills and dual gravitational theories - October 07, 2016 - Theory HEP Group talk at Syracuse University </li>
-  <li> Supersymmetry on the lattice - April 17, 2016 at the APS 2016 Meeting, Salt Lake City, Utah, USA (<a href="talks/aps_april.pdf">PDF</a>)</li>
-  <li> Lattice studies of $N = (8,8)$ SYM - April 08, 2016 - Theory HEP Group talk at Syracuse University </li>
-  </ul>
-   
-   </p>   
-
-   
-  
-   
-   <p>
-   <h3>Academic References </h3>
-   <ul>
-
-
-  <li> Simon Catterall, Syracuse University, USA </li>
-  <li> Robert Edwards, Jefferson Lab, USA </li>
-  <li> Alexander Kemper, North Carolina State University, USA </li>
-  <li> John Preskill, California Institute of Technology, USA </li>
-  <li> David Schaich, University of Liverpool, UK </li>
-  <li> George Siopsis, University of Tennessee Knoxville, USA </li>
-  <li> Pedro Vieira, Perimeter Institute, Canada </li>
-  <li> Toby Wiseman, Imperial College, London, UK
-
-
-  </ul>
-   
-   </p>  
-
-</tr>
-</table>
-            </div>
-         </p>
+      <div class="cv-actions">
+        <a class="btn primary" href="raghav_jha_cv.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>CV (PDF)</a>
       </div>
-   </p>
-</div>
-   </div>
+    </div>
+    <p class="cv-contact">
+      <b>Address</b> 438 Riddick Hall, Raleigh, NC 27695<br>
+      <b>Phone</b> 757-940-9624<br>
+      <b>E-mail</b> <a href="mailto:raghav.govind.jha@gmail.com">raghav.govind.jha@gmail.com</a><br>
+      <b>Personal webpage</b> <a href="https://rgjha.github.io/">https://rgjha.github.io</a>
+    </p>
 
+    <h3 id="employment">Employment</h3>
+    <ul class="timeline">
+      <li><span class="when">September 2025 — present</span><span class="what">NC State University</span></li>
+      <li><span class="when">September 2022 — September 2025</span><span class="what">Postdoc, Jefferson National Lab (JLab)</span></li>
+      <li><span class="when">September 2019 — August 2022</span><span class="what">Postdoc, Perimeter Institute for Theoretical Physics</span></li>
+    </ul>
+
+    <h3 id="interests">Research interests</h3>
+    <p style="font:17px/1.6 var(--serif);margin:0">Lattice field theory, Quantum computation and information, Tensor networks, Quantum chaos, and Random matrix theory.</p>
+
+    <h3 id="education">Education</h3>
+    <ul class="timeline">
+      <li><span class="when">May 2019</span><span class="what">PhD Physics, Syracuse University<small>Advisor: Simon Catterall. Thesis: <em>Holography, large N, and supersymmetry on the lattice</em></small></span></li>
+      <li><span class="when">2011 — 2013</span><span class="what">M.Sc. Physics, Bose Institute and St. Xavier's College, Kolkata, India</span></li>
+      <li><span class="when">2010 — 2011</span><span class="what">M.S. Nanoscience, Sorbonne Université, Paris, France</span></li>
+      <li><span class="when">2007 — 2010</span><span class="what">B.Sc. (Honors), St. Stephen's College, Delhi, India</span></li>
+    </ul>
+
+    <h3 id="honors">Honors and awards</h3>
+    <ul>
+      <li>Henry Levinstein Fellowship for Outstanding Senior Graduate Student - Department of Physics, Syracuse University [USD 2000] 2017</li>
+      <li>College of Arts and Sciences Fellowship for best performance in introductory Graduate Courses - Syracuse University [USD 1700] 2014</li>
+      <li>CSIR/UGC-NET - Junior Research Fellowship (JRF) by Government of India 2013</li>
+      <li>Erasmus Mundus Scholarship for pursuing M.S at UPMC, University of Paris VI [EUR 12000] 2010</li>
+      <li>National Top 25 Students (out of 5153 students) in National Graduate Physics Examination (NGPE) conducted by Indian Association of Physics Teachers (IAPT) 2009</li>
+      <li>KVPY (Kishore Vaigyanik Protsahan Yojana) Scholarship by Department of Science &amp; Technology, Government of India [about USD 3500 in two years] 2008</li>
+      <li>Merit certificate by University of Delhi (11th in the university out of about 1200 students) 2008</li>
+      <li>NIUS (National Initiative on Undergraduate Sciences) Fellowship by Tata Institute of Fundamental Research (TIFR), Mumbai 2008</li>
+    </ul>
+
+    <h3 id="service">Professional activities and computing grants</h3>
+    <ul>
+      <li>Referee for Nature npj Quantum Information (since 2024), Physical Review Letters, Phys. Rev. A, Phys. Rev. D, and Phys. Rev. Res. (since 2020), European Physical Journal (EPJ) (since 2022), IOP Machine Learning: Science &amp; Technology (since 2021). Total papers reviewed: 11</li>
+      <li>Chair of parallel session on 'Quantum Computation and Information' in the 40th Annual Lattice conference at Fermilab, USA [1 August 2023]</li>
+      <li>Co-organizer of 'Quantum Computing Bootcamp' at Jefferson Lab, USA from June 20-30, 2023 funded by Quantum Horizons, Department of Energy (DOE).</li>
+      <li>Quantum Fields and Strings Seminar Organizer at Perimeter Institute [January 2020 - March 2021]</li>
+      <li>Awarded DiRAC computing grant in 2022 for approx. 24M core-hours with D. Schaich, T. Wiseman, A. Joseph</li>
+      <li>Awarded USQCD computing grants of approx. 12M core-hours on Fermilab pi0 machine each year in 2017 &amp; 2018 with S. Catterall, D. Schaich, and J. Giedt</li>
+    </ul>
+
+    <h3 id="mentoring">Mentoring experience</h3>
+    <ul>
+      <li>Nikhil Kalyanapuram (Perimeter Scholar International (PSI) student at Perimeter Institute → PhD Penn State → Industry) 2019-2020</li>
+      <li>Navdeep S. Dhindsa (PhD IISER Mohali → Postdoc at IMSc, Chennai) 2020-2023</li>
+      <li>Vamika Longia (PhD student at IISER Mohali) 2021-2022</li>
+      <li>Abhishek Samlodia (IISER Mohali → PhD candidate at Syracuse University) 2021-</li>
+      <li>Nikhil Bansal (BS-MS IISER Mohali) 2022-2023</li>
+      <li>Shane Thompson (PhD University of Tennessee Knoxville → Postdoc at U.S. Naval Research Lab, Washington DC) 2023-2024</li>
+      <li>Bharath Sambasivam (PhD Syracuse University → Postdoc at Virginia Tech, USA)</li>
+      <li>Ranadeep Roy (PhD student at The Ohio State University)</li>
+      <li>Victor Ale (PhD student at University of Tennessee Knoxville)</li>
+      <li>Nora Bauer (PhD student at University of Tennessee Knoxville)</li>
+    </ul>
+
+    <h3 id="cv-publications">Publications <span class="n"><span data-count-of="cv-pub-list">46</span> papers</span></h3>
+    <ol class="items pubs" id="cv-pub-list" reversed>
+        <li><span class="t">Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets</span><span class="authors">Arnab Bachhar, Tushar Kumar Jain, <span class="me">Raghav G. Jha</span>, Alexander Kemper, Nicholas J. Mayhall</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2612.17286">arXiv</a></span></li>
+        <li><span class="t">3+1 D SU(2) Yang–Mills lattice gauge theory with tree tensor networks — gauge observables, entanglement, and magic</span><span class="authors"><span class="me">Raghav G. Jha</span>, Jaber I. Taher, Bojko Bakalov, Alexander Kemper</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2612.04479">arXiv</a></span></li>
+        <li><span class="t">Nonlocal magic of fermions is bounded by entanglement fluctuations and is logarithmic for free fermions</span><span class="authors"><span class="me">Raghav G. Jha</span>, Dengyao Luo, Alexander Kemper, Bojko Bakalov</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2611.07003">arXiv</a></span></li>
+        <li><span class="t">Non-stabilizerness and entanglement in (2+1)-dimensional SU(2) lattice gauge theory using tensor networks</span><span class="authors"><span class="me">Raghav G. Jha</span>, Jaber I. Taher, M. Asad, Goksu C. Toga, Bojko Bakalov, Alexander Kemper</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2609.28634">arXiv</a></span></li>
+        <li><span class="t">Efficient computation of real-time correlators using Pauli Propagation</span><span class="authors">Alexander Kemper, <span class="me">Raghav G. Jha</span>, Arnab Bachhar, Goksu C. Toga, Mariano Guerrero Perez, Nicholas J. Mayhall</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2607.24924">arXiv</a></span></li>
+        <li><span class="t">Ground state preparation of random all-to-all Hamiltonians using ADAPT-VQE</span><span class="authors">Sabhyata Gupta, Bharath Sambasivam, Sophia E. Economou, Edwin Barnes, Alexander Kemper, <span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2606.18339">arXiv</a></span></li>
+        <li><span class="t">Magic and entanglement in 1+1-dimensional SU(2) lattice gauge theory</span><span class="authors"><span class="me">Raghav G. Jha</span>, Goksu C. Toga, Jaber I. Taher, Bojko Bakalov, Alexander Kemper</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2606.09971">arXiv</a></span></li>
+        <li><span class="t">Quantum simulation of massive Thirring and Gross-Neveu models for arbitrary number of flavors</span><span class="authors">Bojko Bakalov, Joao Getelina, <span class="me">Raghav G. Jha</span>, Alexander Kemper, Yuan Liu</span><span class="meta"><span class="where">Phys. Rev. D 113, 114508 (2026)</span><a href="https://arxiv.org/abs/2602.22313">arXiv</a><a href="papers/h7mq-cbz4.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor renormalization group approach to critical phenomena via symmetry-twisted partition functions</span><span class="authors">Shinichiro Akiyama, <span class="me">Raghav G. Jha</span>, Jun Maeda, Yuya Tanizaki, Judah Unmuth-Yockey</span><span class="meta"><span class="where">Phys. Rev. D 113, 074502 (2026)</span><a href="https://arxiv.org/abs/2601.02681">arXiv</a><a href="papers/PhysRevD113_074502(2026).pdf">PDF</a></span></li>
+        <li><span class="t">Hybrid continuous-discrete-variable quantum computing: a guide to utility</span><span class="authors">A. F. Kemper, A. Alvertis, M. Asaduzzaman, B. N. Bakalov, D. Baron, J. Bierman, B. Burgstahler, S. Chundury, E. R. Das, J. Furches, F. Guo, <span class="me">Raghav G. Jha</span>, K. Klymko, A. Kushwaha, A. Li, A. Majumdar, C. O. Marrero, S. Mohapatra, C. Mori, F. Mueller, D. T. Popovici, T. Stavenger, M. Tirfe, N. M. Tubman, M. Zheng, H. Zhou, Y. Liu</span><span class="meta"><span class="where">Preprint (2025)</span><a href="https://arxiv.org/abs/2511.13882">arXiv</a></span></li>
+        <li><span class="t">On Ising model in magnetic field on the lattice</span><span class="authors"><span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">Preprint (2025)</span><a href="https://arxiv.org/abs/2504.18744">arXiv</a></span></li>
+        <li><span class="t">Finite-temperature phase diagram of the Berenstein-Maldacena-Nastase matrix model on the lattice</span><span class="authors"><span class="me">Raghav G. Jha</span>, Anosh Joseph, David Schaich</span><span class="meta"><span class="where">Phys. Rev. D 111, 094516 (2025)</span><a href="https://arxiv.org/abs/2412.13407">arXiv</a><a href="papers/PhysRevD.111.094516.pdf">PDF</a></span></li>
+        <li><span class="t">Real-Time Scattering in Ising Field Theory using Matrix Product States</span><span class="authors"><span class="me">Raghav G. Jha</span>, Ashley Milsted, Dominik Neuenfeld, John Preskill, Pedro Vieira</span><span class="meta"><span class="where">Phys. Rev. Res. 7, 023266 (2025)</span><a href="https://arxiv.org/abs/2411.13645">arXiv</a><a href="papers/PhysRevRes.7.023266.pdf">PDF</a></span></li>
+        <li><span class="t">Quantum computation of SU(2) lattice gauge theory with continuous variables</span><span class="authors">Victor Ale, Nora Bauer, <span class="me">Raghav G. Jha</span>, Felix Ringer, George Siopsis</span><span class="meta"><span class="where">JHEP 06 (2025) 084</span><a href="https://arxiv.org/abs/2410.14580">arXiv</a><a href="papers/JHEP06(2025)084.pdf">PDF</a></span></li>
+        <li><span class="t">Sparsity dependence of Krylov state complexity in the SYK model</span><span class="authors"><span class="me">Raghav G. Jha</span>, Ranadeep Roy</span><span class="meta"><span class="where">Phys. Rev. D 112, 046017 (2025)</span><a href="https://arxiv.org/abs/2407.20569">arXiv</a><a href="papers/PhysRevD112_046017(2025).pdf">PDF</a></span></li>
+        <li><span class="t">Thermal state preparation of the SYK model using a variational quantum algorithm</span><span class="authors">Jack Araz, <span class="me">Raghav G. Jha</span>, Felix Ringer, Bharath Sambasivam</span><span class="meta"><span class="where">Preprint (2024)</span><a href="https://arxiv.org/abs/2406.15545">arXiv</a></span></li>
+        <li><span class="t">SU(2) principal chiral model with tensor renormalization group on a cubic lattice</span><span class="authors">Shinichiro Akiyama, <span class="me">Raghav G. Jha</span>, Judah Unmuth-Yockey</span><span class="meta"><span class="where">Phys. Rev. D 110, 034519 (2024)</span><a href="https://arxiv.org/abs/2406.10081">arXiv</a><a href="papers/PhysRevD.110.034519.pdf">PDF</a></span></li>
+        <li><span class="t">Phase diagram of generalized XY model using tensor renormalization group</span><span class="authors">Abhishek Samlodia, Vamika Longia, <span class="me">Raghav G. Jha</span>, Anosh Joseph</span><span class="meta"><span class="where">Phys. Rev. D 110, 034504 (2024)</span><a href="https://arxiv.org/abs/2404.17504">arXiv</a><a href="papers/PhysRevD.110.034504.pdf">PDF</a></span></li>
+        <li><span class="t">Hamiltonian simulation of minimal holographic sparsified SYK model</span><span class="authors"><span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">Nucl. Phys. B 1012, 116815 (2025)</span><a href="https://arxiv.org/abs/2404.14784">arXiv</a><a href="papers/NPB_1012_2025_116815.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor renormalization group study of 3D principal chiral model</span><span class="authors">Shinichiro Akiyama, <span class="me">Raghav G. Jha</span>, Judah Unmuth-Yockey</span><span class="meta"><span class="where">PoS LATTICE2023 (2024) 355</span><a href="https://arxiv.org/abs/2312.11649">arXiv</a><a href="papers/LATTICE2023_355.pdf">PDF</a></span></li>
+        <li><span class="t">Nonperturbative phase diagram of two-dimensional N = (2,2) super-Yang-Mills theory</span><span class="authors">Navdeep S. Dhindsa, <span class="me">Raghav G. Jha</span>, Anosh Joseph, David Schaich</span><span class="meta"><span class="where">Phys. Rev. D 110, 054507 (2024)</span><a href="https://arxiv.org/abs/2312.04980">arXiv</a><a href="papers/PhysRevD.110.054507.pdf">PDF</a></span></li>
+        <li><span class="t">Sachdev-Ye-Kitaev model on a noisy quantum computer</span><span class="authors">Muhammad Asaduzzaman, <span class="me">Raghav G. Jha</span>, Bharath Sambasivam</span><span class="meta"><span class="where">Phys. Rev. D 109, 105002 (2024)</span><a href="https://arxiv.org/abs/2311.17991">arXiv</a><a href="papers/PhysRevD.109.105002.pdf">PDF</a></span></li>
+        <li><span class="t">Continuous variable quantum computation of the O(3) model in 1+1 dimensions</span><span class="authors"><span class="me">Raghav G. Jha</span>, Felix Ringer, George Siopsis, Shane Thompson</span><span class="meta"><span class="where">Phys. Rev. A 109, 052412 (2024)</span><a href="https://arxiv.org/abs/2310.12512">arXiv</a><a href="papers/PhysRevA.109.052412.pdf">PDF</a></span></li>
+        <li><span class="t">Quantum computations of the O(3) model using qumodes</span><span class="authors"><span class="me">Raghav G. Jha</span>, Felix Ringer, George Siopsis, Shane Thompson</span><span class="meta"><span class="where">PoS LATTICE2023 (2024) 230</span><a href="https://arxiv.org/abs/2308.06946">arXiv</a><a href="papers/LATTICE2023_230.pdf">PDF</a></span></li>
+        <li><span class="t">GPU-Acceleration of Tensor Renormalization with PyTorch using CUDA</span><span class="authors"><span class="me">Raghav G. Jha</span>, Abhishek Samlodia</span><span class="meta"><span class="where">Comput. Phys. Commun. 294, 108941 (2024)</span><a href="https://arxiv.org/abs/2306.00358">arXiv</a><a href="papers/CPC294(2024)108941.pdf">PDF</a></span></li>
+        <li><span class="t">Notes on Quantum Computation and Information</span><span class="authors"><span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">Preprint (2023)</span><a href="https://arxiv.org/abs/2301.09679">arXiv</a></span></li>
+        <li><span class="t">Supersymmetric Wilson loops on the lattice in the large $N$ limit</span><span class="authors"><span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">Eur. Phys. J. ST 232, 355 (2023)</span><a href="papers/EPJST_paper.pdf">PDF</a></span></li>
+        <li><span class="t">Non-perturbative phase structure of the bosonic BMN matrix model</span><span class="authors">Navdeep S. Dhindsa, <span class="me">Raghav G. Jha</span>, Abhishek Samlodia, Anosh Joseph, David Schaich</span><span class="meta"><span class="where">JHEP 05 (2022) 169</span><a href="https://arxiv.org/abs/2201.08791">arXiv</a><a href="papers/JHEP05(2022)169.pdf">PDF</a></span></li>
+        <li><span class="t">Thermal phase structure of dimensionally reduced super-Yang–Mills</span><span class="authors">David Schaich, <span class="me">Raghav G. Jha</span>, Anosh Joseph</span><span class="meta"><span class="where">PoS LATTICE2021 (2022) 187</span><a href="https://arxiv.org/abs/2201.03097">arXiv</a><a href="papers/LATTICE2021_187.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor renormalization of three-dimensional Potts model</span><span class="authors"><span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">Preprint (2022)</span><a href="https://arxiv.org/abs/2201.01789">arXiv</a></span></li>
+        <li><span class="t">Introduction to Monte Carlo for Matrix Models</span><span class="authors"><span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">SciPost Phys. Lect. Notes 46 (2022)</span><a href="https://arxiv.org/abs/2111.02410">arXiv</a><a href="papers/SciPostPhysLectNotes_46.pdf">PDF</a></span></li>
+        <li><span class="t">Large-$N$ limit of two-dimensional Yang–Mills theory with four supercharges</span><span class="authors">Navdeep S. Dhindsa, <span class="me">Raghav G. Jha</span>, Anosh Joseph, David Schaich</span><span class="meta"><span class="where">PoS LATTICE2021 (2022) 433</span><a href="https://arxiv.org/abs/2109.01001">arXiv</a><a href="papers/LATTICE2021_433.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor renormalization group study of the 3d O(2) model</span><span class="authors">Jacques Bloch, <span class="me">Raghav G. Jha</span>, Robert Lohmayer, Maximilian Meister</span><span class="meta"><span class="where">Phys. Rev. D 104, 094517 (2021)</span><a href="https://arxiv.org/abs/2105.08066">arXiv</a><a href="papers/PhysRevD.104.094517.pdf">PDF</a></span></li>
+        <li><span class="t">Three-dimensional super-Yang-Mills theory on the lattice and dual black branes</span><span class="authors">Simon Catterall, Joel Giedt, <span class="me">Raghav G. Jha</span>, David Schaich, Toby Wiseman</span><span class="meta"><span class="where">Phys. Rev. D 102, 106009 (2020)</span><a href="https://arxiv.org/abs/2010.00026">arXiv</a><a href="papers/PhysRevD.102.106009.pdf">PDF</a></span></li>
+        <li><span class="t">Positive geometries for all scalar theories from twisted intersection theory</span><span class="authors">Nikhil Kalyanapuram, <span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">Phys. Rev. Res. 2, 033119 (2020)</span><a href="https://arxiv.org/abs/2006.15359">arXiv</a><a href="papers/PhysRevResearch.2.033119.pdf">PDF</a></span></li>
+        <li><span class="t">Critical analysis of two-dimensional classical XY model using tensor renormalization group</span><span class="authors"><span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">J. Stat. Mech. (2020) 083203</span><a href="https://arxiv.org/abs/2004.06314">arXiv</a><a href="papers/JStatMech2020_083203.pdf">PDF</a></span></li>
+        <li><span class="t">Thermal phase structure of a supersymmetric matrix model</span><span class="authors">David Schaich, <span class="me">Raghav G. Jha</span>, Anosh Joseph</span><span class="meta"><span class="where">PoS LATTICE2019 (2020) 069</span><a href="https://arxiv.org/abs/2003.01298">arXiv</a><a href="papers/LATTICE2019_069.pdf">PDF</a></span></li>
+        <li><span class="t">Finite $N$ unitary matrix models</span><span class="authors"><span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">Preprint (2020)</span><a href="https://arxiv.org/abs/2003.00341">arXiv</a></span></li>
+        <li><span class="t">Tensor renormalization group study of the non-Abelian Higgs model in two dimensions</span><span class="authors">Alexei Bazavov, Simon Catterall, <span class="me">Raghav G. Jha</span>, Judah Unmuth-Yockey</span><span class="meta"><span class="where">Phys. Rev. D 99, 114507 (2019)</span><a href="https://arxiv.org/abs/1901.11443">arXiv</a><a href="papers/PhysRevD.99.114507.pdf">PDF</a></span></li>
+        <li><span class="t">Lattice quantum gravity with scalar fields</span><span class="authors"><span class="me">Raghav G. Jha</span>, Jack Laiho, Judah Unmuth-Yockey</span><span class="meta"><span class="where">PoS LATTICE2018 (2018) 043</span><a href="https://arxiv.org/abs/1810.09946">arXiv</a><a href="papers/LATTICE2018_043.pdf">PDF</a></span></li>
+        <li><span class="t">The properties of D1-branes from lattice super-Yang-Mills theory using gauge/gravity duality</span><span class="authors"><span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">PoS LATTICE2018 (2018) 308</span><a href="https://arxiv.org/abs/1809.00797">arXiv</a><a href="papers/LATTICE2018_308.pdf">PDF</a></span></li>
+        <li><span class="t">On the removal of the trace mode in lattice $N = 4$ super Yang-Mills theory</span><span class="authors">Simon Catterall, Joel Giedt, <span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">Phys. Rev. D 98, 095017 (2018)</span><a href="https://arxiv.org/abs/1808.04735">arXiv</a><a href="papers/PhysRevD.98.095017.pdf">PDF</a></span></li>
+        <li><span class="t">Nonperturbative study of dynamical SUSY breaking in N = (2,2) Yang-Mills theory</span><span class="authors">Simon Catterall, <span class="me">Raghav G. Jha</span>, Anosh Joseph</span><span class="meta"><span class="where">Phys. Rev. D 97, 054504 (2018)</span><a href="https://arxiv.org/abs/1801.00012">arXiv</a><a href="papers/PhysRevD.97.054504.pdf">PDF</a></span></li>
+        <li><span class="t">Truncation of lattice $N = 4$ super Yang-Mills</span><span class="authors">Simon Catterall, Joel Giedt, <span class="me">Raghav G. Jha</span></span><span class="meta"><span class="where">EPJ Web Conf. 175, 11008 (2018)</span><a href="papers/epjconf_lattice2018_11008.pdf">PDF</a></span></li>
+        <li><span class="t">Testing the holographic principle using lattice simulations</span><span class="authors"><span class="me">Raghav G. Jha</span>, Simon Catterall, David Schaich, Toby Wiseman</span><span class="meta"><span class="where">EPJ Web Conf. 175, 08004 (2018)</span><a href="https://arxiv.org/abs/1710.06398">arXiv</a><a href="papers/epjconf_lattice2018_08004.pdf">PDF</a></span></li>
+        <li><span class="t">Testing holography using the lattice with super-Yang-Mills theory on a 2-torus</span><span class="authors">Simon Catterall, <span class="me">Raghav G. Jha</span>, David Schaich, Toby Wiseman</span><span class="meta"><span class="where">Phys. Rev. D 97, 086020 (2018)</span><a href="https://arxiv.org/abs/1709.07025">arXiv</a><a href="papers/PhysRevD.97.086020.pdf">PDF</a></span></li>
+    </ol>
+
+    <h3 id="cv-talks">Invited talks and lectures <span class="n"><span data-count-of="cv-talk-list">60</span> talks</span></h3>
+    <ol class="items talks" id="cv-talk-list" reversed>
+        <li><span class="t">Probing magic and entanglement in 1+1-dimensional SU(2) Hamiltonian lattice gauge theory, Lattice 2026, University of Maryland, MD, USA — July 28, 2026</span></li>
+        <li><span class="t">Quantum computation of massive four-fermion models in 1+1 dimensions for arbitrary flavor number, APS Global Summit, Denver, CO, USA — March 18, 2026</span></li>
+        <li><span class="t">Classical and quantum computing for problems in physics Illinois State University, Normal, IL, USA — February 02, 2026</span></li>
+        <li><span class="t">From qubits and qumodes to quantum fields: quantum information for quantum field theory Lawrence Berkeley Lab, Berkeley, CA, USA — December 01, 2025</span></li>
+        <li><span class="t">Quantum computation of random Hamiltonians Hybrid CV/DV Retreat Meeting, Friday Institute, NC State University, Raleigh, NC, USA October 13, 2025</span></li>
+        <li><span class="t">Quantum gravity on noisy quantum computers APS Global Summit, Anaheim, CA, USA March 17, 2025</span></li>
+        <li><span class="t">Probing Fundamental Physics in the Age of Quantum Information Processing, Tennessee Knoxville, USA March 13, 2025</span></li>
+        <li><span class="t">Real-time scattering in Ising field theory Brookhaven National Laboratory, Upton, NY, February 13, 2025</span></li>
+        <li><span class="t">Krylov complexity for quantum chaos on quantum computer, CFNS Workshop, Stony Brook University, NY, USA February 12, 2025</span></li>
+        <li><span class="t">Scattering in Ising field theory UC Berkeley/LBNL Nuclear Theory Seminar, Berkeley, CA, USA [Online] January 29, 2025</span></li>
+        <li><span class="t">Probing fundamental physics in a new era of computation University of Miami, USA January 22, 2025</span></li>
+        <li><span class="t">State preparation and operator growth of SYK model on IBM quantum computer, Tensor Network 2024 workshop, Ishikawa, Japan [Online] November 17, 2024</span></li>
+        <li><span class="t">Thermal state preparation and dynamics of random all-to-all fermionic model (17 July, 2024) - Massachusetts Institute of Technology (MIT), C2QA meeting, Boston, USA</span></li>
+        <li><span class="t">SYK model on a noisy quantum computer - dynamics and state preparation (May 07, 2024) - University of Witwatersrand, South Africa (Online)</span></li>
+        <li><span class="t">Introduction to tensor networks (29-30 April, 2 May 2024) - University of Pretoria, South Africa</span></li>
+        <li><span class="t">Quantum computing for quantum many-body systems (17 April, 2024) - William & Mary, VA, USA</span></li>
+        <li><span class="t">Approaches to universal quantum computing for spin and gauge models (16 April, 2024) - University of Iowa</span></li>
+        <li><span class="t">Random dense Hamiltonians on current noisy quantum computers (28 March, 2024) - University of Maryland</span></li>
+        <li><span class="t">Extracting some Physics with IBM's 127-qubit quantum processor (13 March, 2024) - Jefferson Lab</span></li>
+        <li><span class="t">Real-time dynamics of SYK model on a noisy quantum computer (05 March, 2024) - Workshop on 'Toward quantum simulation of gauge/gravity duality and lattice gauge theory', Queen Mary University of London (Online)</span><span class="meta"><a href="talks/QML_050324.pdf">PDF</a></span></li>
+        <li><span class="t">SYK model on a noisy quantum computer (06 February, 2024) - Indian Institute of Science (IISc), Bangalore, India</span><span class="meta"><a href="talks/IISc060224.pdf">PDF</a></span></li>
+        <li><span class="t">Quantum Computation of the O(3) model using qumodes (02 August, 2023) - Lattice 2023, Fermilab, USA</span></li>
+        <li><span class="t">Computation with Quantum Mechanics (June 20, 2023) - Set of two lectures at Quantum Computation Bootcamp, Jefferson Lab, USA</span></li>
+        <li><span class="t">Can quantum computation improve our understanding of quantum fields? (June 7, 2023) - Set of two lectures at HUGS 2023 Summer School, Jefferson Lab, USA</span></li>
+        <li><span class="t">Non-linear sigma models using quantum computation (May 30, 2023) at C2QA Meeting, New York City, USA</span></li>
+        <li><span class="t">Introduction to Quantum Computing methods in Physics (April 27, 2023) at Tata Institute, Mumbai, India (Online)</span><span class="meta"><a href="talks/TIFR_270423.pdf">PDF</a></span></li>
+        <li><span class="t">Aspects of Classical and Quantum Computing of Quantum Many-Body Systems (February 10, 2023) at Ashoka University (Online)</span><span class="meta"><a href="talks/Ashoka_100223.pdf">PDF</a></span></li>
+        <li><span class="t">Classical computation using tensor networks and quantum computation with qubits and qumodes (November 14, 2022) at Jefferson Lab, USA</span></li>
+        <li><span class="t">Application of tensor methods to real-space renormalization and real-time study of field theories (October 31, 2022) at Brookhaven National Lab, USA (Online)</span></li>
+        <li><span class="t">New tools for old problems in spin and gauge models on the lattice (October 12, 2022) at IIT Hyderabad, India (Online)</span></li>
+        <li><span class="t">Some old problems on the lattice using tensors (August 26, 2022) at NUMSTRINGS 2022 conference at ICTS, India</span></li>
+        <li><span class="t">Introduction to Quantum Computation using QISKIT (June 21 and 22, 2022) at Rensselaer Polytechnic Institute, Troy, USA (Online)</span></li>
+        <li><span class="t">New approach to continuous spin models in two and three dimensions (May 17, 2022) at APTCP, Pohang, South Korea (Online)</span></li>
+        <li><span class="t">Holography with large matrices on the lattice (March 24, 2022) at UNAM, Mexico City, Mexico</span></li>
+        <li><span class="t">Large N matrix models using Monte Carlo and Bootstrap (February 22, 2022) at University of Surrey, UK (Online)</span></li>
+        <li><span class="t">Introduction to tensor networks and spin systems (January 11, 2022) at Azim Premji University, Bengaluru, India (Online)</span></li>
+        <li><span class="t">Tensor networks and spin models (December 7, 2021) - at Indian Institute of Science Education and Research (IISER), Mohali, India (Online)</span><span class="meta"><a href="talks/IISERM_071221.pdf">PDF</a></span></li>
+        <li><span class="t">Real-space tensor renormalization for spin models in three dimensions - November 19, 2021 at Perimeter Institute</span></li>
+        <li><span class="t">Solving matrix models at large and finite N (June 28 and 29, 2021) - Two lectures for Summer School 2021 at Rensselaer Polytechnic Institute, USA (Online due to COVID-19 pandemic)</span><span class="meta"><a href="talks/RPI_2021_Lec1_2.pdf">PDF</a></span></li>
+        <li><span class="t">Holographic gauge theories on the lattice - June 23, 2021 at Dublin Institute for Advanced Studies, Dublin, Ireland (Online via Zoom due to COVID-19 pandemic)</span><span class="meta"><a href="talks/DIAS_230621.pdf">PDF</a></span></li>
+        <li><span class="t">Old and new methods for new and old problems in Physics - March 8, 2021 at Indian Institute of Technology (IIT) Madras (Online via Zoom due to COVID-19 pandemic)</span><span class="meta"><a href="talks/Collo_IITM.pdf">PDF</a></span></li>
+        <li><span class="t">Probing holographic dualities with lattice supersymmetric Yang-Mills theories - February 25, 2021 at Massachusetts Institute of Technology (Online via Zoom due to COVID-19 pandemic)</span><span class="meta"><a href="talks/MIT_v2.pdf">PDF</a><a href="http://y2u.be/fO8A18uwYIM">YouTube</a></span></li>
+        <li><span class="t">New tool for old problems - Tensor network approach to spin models and gauge theories - October 14, 2020 at University of Liverpool, UK (Online via Zoom due to COVID-19 pandemic)</span><span class="meta"><a href="talks/Seminar_v2.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor Networks: Algorithm & Applications - June 10 and 11, 2020 - Two lectures [1.5 hours each] for CyberTraining Summer School 2020 at Rensselaer Polytechnic Institute, USA (Online due to COVID-19 pandemic)</span><span class="meta"><a href="talks/cs2020.pdf">PDF</a></span></li>
+        <li><span class="t">Holographic aspects of supersymmetric gauge theories - October 4, 2019 - Perimeter Institute</span></li>
+        <li><span class="t">Numerical Approaches to Holography - August 28, 2019 - Seminar at Ashoka University, Sonipat, India</span><span class="meta"><a href="talks/Ashoka280819.pdf">PDF</a></span></li>
+        <li><span class="t">Numerical Approaches to Holography - August 08, 2019 - Seminar at Indian Institute of Science Education and Research (IISER), Mohali, India</span></li>
+        <li><span class="t">Holography, large N, and supersymmetry on the lattice - April 02, 2019 - Ph.D. Defense talk</span><span class="meta"><a href="talks/talk_v1_phd.pdf">PDF</a></span></li>
+        <li><span class="t">Fundamentals of Quantum Entropy - March 29, 2019</span></li>
+        <li><span class="t">Holographic dualities and tensor renormalization group study of gauge theories - March 11, 2019 - Interdisciplinary Quantum Fields and Strings + Tensor Networks Initiative invited talk at Perimeter Institute</span><span class="meta"><a href="talks/PI_2019.pdf">PDF</a><a href="https://www.perimeterinstitute.ca/videos/interdisciplinary-seminar-holographic-dualities-and-tensor-renormalization-group-study-gauge">PIRSA</a></span></li>
+        <li><span class="t">Matrix Models - December 7, 2018 - Theory HEP Group talk at Syracuse University</span></li>
+        <li><span class="t">Lattice gravity and scalar fields - July 23, 2018 at Annual Lattice Conference 2018, Michigan, USA</span><span class="meta"><a href="talks/edt.pdf">PDF</a></span></li>
+        <li><span class="t">Supersymmetry breaking and gauge/gravity duality on the lattice - April 06, 2018 - Lattice beyond Standard Model 2018 at UC Boulder, Colorado</span><span class="meta"><a href="talks/lbsm18_jha.pdf">PDF</a></span></li>
+        <li><span class="t">Large $N$ gauge theories - March 09, 2018 - Theory HEP Group talk at Syracuse University</span></li>
+        <li><span class="t">Recent results from lattice supersymmetry in d &lt; 4 dimensions - January 31, 2018 - NUMSTRINGS I conference at ICTS, Bangalore</span><span class="meta"><a href="talks/talk_ICTS_v1.pdf">PDF</a><a href="https://www.youtube.com/watch?v=Zey6DAEiw0c">YouTube</a></span></li>
+        <li><span class="t">Testing gauge/gravity duality using lattice simulations - July 22, 2017 at Annual Lattice Conference 2017, Granada, Spain</span><span class="meta"><a href="talks/lattice2017_rgjha.pdf">PDF</a></span></li>
+        <li><span class="t">Testing holography through lattice simulations - April 04, 2017 at Quantum Gravity, String theory, and Holography conference at Yukawa Institute for Theoretical Physics, Kyoto, Japan</span><span class="meta"><a href="talks/kyoto_v1.pdf">PDF</a></span></li>
+        <li><span class="t">Maximally supersymmetric Yang-Mills and dual gravitational theories - October 07, 2016 - Theory HEP Group talk at Syracuse University</span></li>
+        <li><span class="t">Supersymmetry on the lattice - April 17, 2016 at the APS 2016 Meeting, Salt Lake City, Utah, USA</span><span class="meta"><a href="talks/aps_april.pdf">PDF</a></span></li>
+        <li><span class="t">Lattice studies of $N = (8,8)$ SYM - April 08, 2016 - Theory HEP Group talk at Syracuse University</span></li>
+    </ol>
+
+    <h3 id="references">Academic references</h3>
+    <ul>
+      <li>Simon Catterall, Syracuse University, USA</li>
+      <li>Robert Edwards, Jefferson Lab, USA</li>
+      <li>Alexander Kemper, North Carolina State University, USA</li>
+      <li>John Preskill, California Institute of Technology, USA</li>
+      <li>David Schaich, University of Liverpool, UK</li>
+      <li>George Siopsis, University of Tennessee Knoxville, USA</li>
+      <li>Pedro Vieira, Perimeter Institute, Canada</li>
+      <li>Toby Wiseman, Imperial College, London, UK</li>
+    </ul>
+  </article>
+
+  <footer class="foot">
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="raghav_jha_cv.pdf">CV (PDF)</a>
+      <a href="story.html">Story behind each paper</a>
+      <a href="mailto:raghav.govind.jha@gmail.com">Email</a>
+    </nav>
+  </footer>
 </main>
 </div>
 
 <script src="vendor/katex/katex.min.js"></script>
 <script src="vendor/katex/auto-render.min.js"></script>
-<script src="js/plane.js"></script>
+<script src="js/field.js"></script>
 <script src="js/site.js"></script>
 </body>
 </html>

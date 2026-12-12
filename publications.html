@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a12">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="js/theme.js"></script>
 <title>Papers, counted</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
 <style>
 :root{
   --bg:#070a12;--panel:rgba(13,17,28,.84);--solid:#0d111c;--ink:#e9edf6;--mut:#98a3bb;--line:#252d40;
@@ -259,6 +260,19 @@ textarea{width:100%;font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;co
 form.add select{width:100%;margin-top:5px}
 #p-update h3:first-child{margin-top:14px}
 @media (max-width:720px){#hud{width:auto}.stats.three div b{font-size:19px}}
+
+/* shared site theme switch + home link (added for the site-wide theme) */
+#theme{width:36px;height:36px;padding:0;display:grid;place-items:center;flex:0 0 auto;transition:border-color .2s,color .2s}
+#theme:hover{border-color:var(--gold);color:var(--gold)}
+#theme svg{width:18px;height:18px;overflow:visible}
+#theme .tt-sun,#theme .tt-moon{transform-origin:12px 12px;transition:transform .5s cubic-bezier(.22,.61,.36,1),opacity .3s}
+#theme .tt-sun{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+#theme .tt-sun circle{fill:currentColor;stroke:none}
+#theme .tt-moon{fill:currentColor;opacity:0;transform:rotate(-70deg) scale(.5)}
+:root[data-theme="light"] #theme .tt-sun{opacity:0;transform:rotate(90deg) scale(.5)}
+:root[data-theme="light"] #theme .tt-moon{opacity:1;transform:none}
+#top nav a.home{color:var(--mut)}
+#top nav a.home:hover{color:var(--gold)}
 </style>
 </head>
 <body>
@@ -267,6 +281,7 @@ form.add select{width:100%;margin-top:5px}
 <header id="top">
   <a class="brand" href="#" data-act="story">Papers, counted <span>· <span data-k="span"></span></span></a>
   <nav>
+    <a href="index.html" class="home">Home</a>
     <a href="#" data-act="story" class="w">Story</a>
     <a href="#explore" data-act="explore">Explore</a>
     <a href="#papers" data-pane="papers">Papers</a>
@@ -275,7 +290,7 @@ form.add select{width:100%;margin-top:5px}
     <a href="#words" data-pane="words" class="w">Keywords</a>
     <a href="#update" data-pane="update">Update</a>
   </nav>
-  <button id="theme" title="Switch between dark and light" aria-label="Switch between dark and light">◐</button>
+  <button id="theme" type="button" title="Switch between dark and light" aria-label="Switch between dark and light"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="tt-sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g><path class="tt-moon" d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z"/></svg></button>
 </header>
 
 <div id="year" aria-hidden="true"></div>
@@ -1030,7 +1045,7 @@ $('#pclose').onclick=closePane;
 addEventListener('keydown',e=>{if(e.key==='Escape'){if(paneId)closePane();else if(explore)setExplore(false)}});
 $('#q').addEventListener('input',e=>{if(paneId==='papers'){qs.papers=e.target.value;renderPapers()}else if(paneId==='people'){qs.people=e.target.value;renderPeople()}});
 $('#qclear').onclick=()=>{$('#q').value='';$('#q').dispatchEvent(new Event('input'));$('#q').focus()};
-$('#theme').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==='light'?'dark':'light';try{localStorage.setItem(LS+'.theme',r.dataset.theme)}catch(e){}readColors();invalidate()};
+$('#theme').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('rgjha-theme',r.dataset.theme)}catch(e){}readColors();invalidate()};
 $('#replay').onclick=e=>{e.preventDefault();startGrow()};
 $('#yr').addEventListener('input',()=>{growing=false;hudYear()});
 $('#play').onclick=()=>{growing=true;growT0=performance.now();flt.t1=D.tmin-.2;invalidate()};
@@ -1046,7 +1061,8 @@ $('#f-th').innerHTML=DATA.themes.map((t,i)=>'<option value="'+i+'">'+esc(t)+'</o
 function refreshAll(){flt.focus=null;if(paneId!=='papers')searchSet=null;renderStory();renderTables();if(paneId==='papers')renderPapers();if(paneId==='people')renderPeople();buildNetwork();WORDS=[];cloudKey='';if(explore){$('#yr').max=D.y1;$('#yr').value=D.y1;hudYear(true)}applyFilter();layout()}
 
 /* ---------- start ---------- */
-try{const t=localStorage.getItem(LS+'.theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
+try{const t=localStorage.getItem('rgjha-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}
+document.addEventListener('themechange',()=>{readColors();invalidate()});
 readColors(); recompute(); renderStory(); renderTables(); formDefaults(); buildNetwork();
 addEventListener('resize',resize); resize(); setStep('hero',true); onScroll();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{cloudKey='';invalidate()});

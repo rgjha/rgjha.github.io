@@ -1,0 +1,66 @@
+/* outreach-theme.css — the site-wide light/dark switch for the paper
+   explainers in /outreach. Light is each explainer's original look; this file
+   only adds the dark palette, the switch and a link home.
+   Loaded after the explainer's own style.css. */
+
+:root { --plane-lat: 175, 193, 174; --plane-sig: 179, 18, 63; --canvas-mat: transparent; }
+
+:root[data-theme="dark"] {
+  --paper:   #070a12;
+  --ink:     #e3e8f1;
+  --lattice: #34445a;
+  --solid:   #6cc0e0;
+  --signal:  #ff6f8f;
+  --wash:    #111827;
+  --rule:    #252d40;
+  --plane-lat: 56, 68, 90;
+  --plane-sig: 255, 111, 143;
+  --canvas-mat: #e7ece2;   /* canvas heatmaps keep their light paper */
+  color-scheme: dark;
+}
+:root[data-theme="dark"] .scope,
+:root[data-theme="dark"] .preprint,
+:root[data-theme="dark"] .thread { background: color-mix(in srgb, #0d111c 86%, transparent); }
+:root[data-theme="dark"] .stage canvas { background: var(--canvas-mat); border-radius: 6px; }
+:root[data-theme="dark"] .figure img,
+:root[data-theme="dark"] .stage img { background: #fff; border-radius: 6px; }
+:root[data-theme="dark"] .handle .knob { fill: var(--paper); }
+:root[data-theme="dark"] .btn:hover { color: #fff; }
+
+/* corner: link home + theme switch */
+.site-corner {
+  position: fixed; top: 12px; right: 12px; z-index: 60;
+  display: flex; align-items: center; gap: 6px; padding: 4px;
+  background: color-mix(in srgb, var(--paper) 80%, transparent);
+  border: 1px solid var(--rule); border-radius: 12px;
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  font-family: var(--mono, ui-monospace, monospace); font-size: 0.74rem;
+}
+.site-corner a {
+  color: var(--ink-70, var(--ink)); text-decoration: none; padding: 6px 9px; border-radius: 8px;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.site-corner a:hover { color: var(--signal); }
+.site-corner a svg { width: 14px; height: 14px; }
+.site-corner .theme-toggle {
+  width: 32px; height: 32px; padding: 0; display: grid; place-items: center; cursor: pointer;
+  color: var(--ink); background: transparent; border: 1px solid var(--rule); border-radius: 8px;
+  transition: border-color .2s, color .2s;
+}
+.site-corner .theme-toggle:hover { border-color: var(--signal); color: var(--signal); }
+.site-corner .theme-toggle svg { width: 17px; height: 17px; overflow: visible; }
+.theme-toggle .tt-sun, .theme-toggle .tt-moon { transform-origin: 12px 12px; transition: transform .5s cubic-bezier(.22,.61,.36,1), opacity .3s; }
+.theme-toggle .tt-sun { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.theme-toggle .tt-sun circle { fill: currentColor; stroke: none; }
+.theme-toggle .tt-moon { fill: currentColor; opacity: 0; transform: rotate(-70deg) scale(.5); }
+:root[data-theme="light"] .theme-toggle .tt-sun { opacity: 0; transform: rotate(90deg) scale(.5); }
+:root[data-theme="light"] .theme-toggle .tt-moon { opacity: 1; transform: none; }
+@media (max-width: 560px) { .site-corner .lbl { display: none; } }
+
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+html.theme-vt::view-transition-new(root) { animation: vt-reveal .6s cubic-bezier(.4, 0, .2, 1); }
+@keyframes vt-reveal {
+  from { clip-path: circle(0 at var(--vt-x) var(--vt-y)); }
+  to   { clip-path: circle(var(--vt-r) at var(--vt-x) var(--vt-y)); }
+}
+@media print { .site-corner { display: none; } }

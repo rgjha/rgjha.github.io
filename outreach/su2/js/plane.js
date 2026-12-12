@@ -22,6 +22,13 @@
     var cs = getComputedStyle(document.documentElement);
     var c = parseFloat(cs.getPropertyValue("--cell"));
     if (c > 0) cell = c;
+    // colours follow the site theme (see /css/outreach-theme.css)
+    var rgb = function (k, fb) {
+      var v = cs.getPropertyValue(k).split(",").map(parseFloat);
+      return v.length === 3 && !v.some(isNaN) ? v : fb;
+    };
+    col.lat = rgb("--plane-lat", col.lat);
+    col.sig = rgb("--plane-sig", col.sig);
   }
 
   function pickCell() {
@@ -133,6 +140,7 @@
     resize();
     window.addEventListener("scroll", schedule, { passive: true });
     window.addEventListener("resize", resize);
+    document.addEventListener("themechange", function () { readVars(); draw(); });
   }
 
   EV.plane = {

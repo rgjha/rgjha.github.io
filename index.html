@@ -1,438 +1,402 @@
 <!DOCTYPE html>
-<html lang="en" class="boot">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Raghav Govind Jha — theoretical physics, quantum computation & information, lattice gauge theory</title>
-<meta name="description" content="Raghav Govind Jha — research scholar in physics at NC State University. Lattice field theory, tensor networks, quantum computation and information.">
-<meta name="color-scheme" content="light">
-<link rel="preload" as="font" type="font/woff2" href="fonts/bricolage-latin-3eafbb15.woff2" crossorigin>
+<title>Raghav Govind Jha — theoretical physics, quantum computation &amp; information, lattice gauge theory</title>
+<meta name="description" content="Raghav Govind Jha — assistant research scholar in physics at NC State University. Lattice field theory, tensor networks, quantum computation and information.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#070a12">
+<meta property="og:title" content="Raghav Govind Jha">
+<meta property="og:description" content="Theoretical physics: quantum information &amp; computation, lattice gauge theory, tensor networks.">
+<meta property="og:image" content="https://rgjha.github.io/gallery/web/p230826-720.webp">
+<meta property="og:url" content="https://rgjha.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="js/theme.js"></script>
 <link rel="preload" as="font" type="font/woff2" href="fonts/sourceserif-latin-a15d607a.woff2" crossorigin>
-<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="preload" as="font" type="font/woff2" href="fonts/plexsans-latin-400.woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
 <link rel="stylesheet" href="css/site.css">
 <script data-goatcounter="https://rgjha.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
-<body>
-
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
-<canvas id="plane" aria-hidden="true"></canvas>
+<canvas id="field" aria-hidden="true"></canvas>
+
+<header class="topbar">
+  <a class="brand" href="#main" aria-label="Raghav Govind Jha, back to top">
+    <svg class="mark" viewBox="0 0 22 22" aria-hidden="true"><circle class="f" cx="3" cy="3" r="1.6"/><circle class="f" cx="11" cy="3" r="1.6"/><circle class="f" cx="19" cy="3" r="1.6"/><circle class="f" cx="3" cy="11" r="1.6"/><circle class="c" cx="11" cy="11" r="2.6"/><circle class="f" cx="19" cy="11" r="1.6"/><circle class="f" cx="3" cy="19" r="1.6"/><circle class="f" cx="11" cy="19" r="1.6"/><circle class="f" cx="19" cy="19" r="1.6"/></svg>
+    <span class="name">Raghav Govind Jha</span>
+  </a>
+  <nav class="topnav" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#talks">Talks</a>
+    <a href="#notes">Notes</a>
+    <a href="#projects">Projects</a>
+    <a href="#photos">Photos</a>
+    <span class="sep" aria-hidden="true"></span>
+    <a class="ext" href="cv.html">CV</a>
+  </nav>
+  <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><g class="tt-sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g><path class="tt-moon" d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z"/></svg>
+  </button>
+</header>
 
 <div class="page">
 <main id="main">
 
-<!-- ============================ HERO ============================ -->
-<header class="hero wrap" data-mood="0.85,0">
-  <div class="hero__grid">
-    <div class="hero__col">
-      <p class="eyebrow">Theoretical physics · Quantum information & computation  Lattice gauge theory </p>
-      <h1>Raghav<br>Govind<span class="thin">Jha</span></h1>
-      <p class="lede">
-        Assistant Research scholar in the Physics department at NC State University.
-      </p>
-      <div class="actions">
-        <a class="btn" href="raghav_jha_cv.pdf">CV [PDF]</a>
-        <a class="btn btn--ghost" href="cv.html">CV [HTML]</a>
-        <a class="btn btn--ghost" href="story.html">Story behind each paper</a>
+  <!-- Hero -->
+  <section class="hero wrap" id="home" aria-label="Introduction">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="kick">Theoretical physics · Quantum information &amp; computation · Lattice gauge theory</p>
+        <h1><span class="ln"><span>Raghav</span></span><span class="ln"><span>Govind</span></span><span class="ln"><span>Jha</span></span></h1>
+        <p class="lede">Assistant research scholar in the Physics Department at NC State University.</p>
+        <div class="go">
+          <a class="btn primary" href="raghav_jha_cv.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>CV (PDF)</a>
+          <a class="btn" href="cv.html">CV (HTML)</a>
+          <a class="btn" href="story.html">Story behind each paper</a>
+          <a class="btn" href="publications.html">Papers, counted</a>
+        </div>
+        <a class="cue" href="#about"><i aria-hidden="true"></i>Scroll</a>
       </div>
-      <div class="nav-chips" role="navigation" aria-label="Sections">
-        <a class="chip" href="#about">about</a>
-        <a class="chip" href="#research">research</a>
-        <a class="chip" href="#publications">publications</a>
-        <a class="chip" href="#talks">talks</a>
-        <a class="chip" href="#notes">notes</a>
-        <a class="chip" href="#ml">Other cool stuff</a>
-        <a class="chip" href="#photos">travel photos</a>
+
+      <aside class="hero-card panel" aria-label="Positions, profiles and contact">
+        <div>
+          <p class="label">Positions</p>
+          <p>NC State University (2025–). Previously Jefferson Lab (2022–2025) and Perimeter Institute (2019–2022). PhD, Syracuse University (2019).</p>
+        </div>
+        <div>
+          <p class="label">Find me</p>
+          <div class="links">
+            <a class="pill" href="https://scholar.google.com/citations?user=1-lEPu4AAAAJ&amp;hl=en&amp;oi=sra">Google Scholar</a>
+            <a class="pill" href="https://inspirehep.net/authors/1597759">iNSPIRE-HEP</a>
+            <a class="pill" href="https://orcid.org/0000-0003-2933-0102">ORCiD</a>
+            <a class="pill" href="https://github.com/rgjha/">GitHub</a>
+            <a class="pill" href="https://twitter.com/rgjha1989">Twitter</a>
+          </div>
+        </div>
+        <div class="mail">
+          <p class="label">Contact</p>
+          <p><a href="mailto:raghav.govind.jha@gmail.com">raghav.govind.jha@gmail.com</a><a href="mailto:raghavgjha@zohomail.com">raghavgjha@zohomail.com</a></p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="sec wrap" id="about">
+    <div class="sec-head"><div><h2>About</h2></div></div>
+    <div class="sec-body panel prose rv">
+      <figure class="portrait" style="margin-top:0">
+        <img src="gallery/web/p230826-720.webp" alt="Raghav Govind Jha" width="720" height="864" decoding="async">
+      </figure>
+      <p>Hello! I am an assistant research scholar in the Physics department at NC State University, working on a wide range of problems in theoretical and computational physics with <a href="https://kemperlab.github.io">Lex Kemper</a>, <a href="https://math.sciences.ncsu.edu/people/bnbakalo/">Bojko Bakalov</a>, and <a href="https://yuanliu.group">Yuan Liu</a>, funded by a <a href="https://research.ncsu.edu/nc-state-to-lead-doe-quantum-computing-research/">DOE project</a>.</p>
+      <p>Before starting this position in September 2025, I was at <a href="https://www.jlab.org">Jefferson Lab</a> for three years as a postdoctoral researcher working on various aspects of quantum computing, utilizing both qubit-based and qumode-based approaches to universal quantum computing. My research advisor at Jefferson Lab was Robert Edwards, an expert in hadron spectroscopy and computational physics.</p>
+      <p>Before coming to Jefferson Lab, I spent three years at the Perimeter Institute for Theoretical Physics in Waterloo, Canada, where I worked under the guidance of Pedro Vieira and Guifre Vidal as a postdoctoral researcher partially funded by the Simons Foundation. I completed my Ph.D. at Syracuse University in May 2019, advised by Simon Catterall. My thesis explored problems in lattice field theory based on Monte Carlo simulations, especially its application to the thermodynamics of black holes in supergravity through the gauge/gravity duality.</p>
+      <p>I grew up in different states of India (Darbhanga, Bihar, during 1993–1999 studying at Harrow English School, Heera Public School in Delhi from 1999 until 2001; and eventually completing my high school education from DAV Multipurpose School, Sonipat, Haryana, from 2001 until 2007). I studied for my bachelor's degree in physics (with honours) at <a href="https://www.ststephens.edu">St. Stephen's College, Delhi</a> while being a KVPY (funded by the Department of Science and Technology, Government of India) scholar. In 2010, I received a one-year Erasmus scholarship from the European Union to study for an MS at the University of Paris-6 (now Sorbonne Université), writing my thesis on trilayer graphene using ab-initio density functional theory calculations. I then moved back to India and completed another MS in astroparticle physics from Bose Institute and St. Xavier's College (2011–2013), with thesis research on Monte Carlo methods for the path integral approach to quantum field theories. I was awarded the CSIR/UGC fellowship in my final year of MSc by the Government of India, which I had to decline since I moved to the US for my PhD in 2013.</p>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section class="sec wrap" id="research">
+    <div class="sec-head"><div><h2>Research</h2></div></div>
+    <div class="sec-body panel prose rv">
+      <div class="callout">
+        <p class="label">For students</p>
+        <p>If you would like to work on a research project, please contact me. Until I get a faculty position, I cannot write a reference letter for any of your future applications. If you are still interested, I'd love to talk and discuss potential projects. I am interested in various problems related to lattice gauge theory, tensor networks, discrete and continuous variable approaches to quantum computing, machine learning such as RBM, matrix models, computational complexity theory, variational algorithms like conventional VQE and d-sparse VQE, Hamiltonian simulation, and quantum chaos. If you would rather work on your own problem/project with me, I would be even more excited to learn and work with you. Please email me at <a href="mailto:raghavgjha@zohomail.com">raghavgjha@zohomail.com</a> or <a href="mailto:raghav.govind.jha@gmail.com">raghav.govind.jha@gmail.com</a>.</p>
+      </div>
+      <p>My work right now centers on near-term quantum devices and the application of quantum computation to quantum many-body problems, together with machine learning approaches in physics such as neural quantum states (NQS). I am interested in how far available and early fault-tolerant hardware can be pushed for problems in field theory and many-body physics, and in the classical methods — tensor networks and learning-based ansätze — that complement them. For those interested in quantum computing, I wrote a small review a few years ago — <a href="https://arxiv.org/abs/2301.09679">on arXiv here</a> — based on lectures given at the RPI Summer School (June 2022), the Hampton University Graduate Studies (HUGS) program, and the Quantum Computing Bootcamp at Jefferson Lab (June 2023). I highly recommend the notes (also an upcoming book published by Cambridge University Press) by John Preskill, <a href="https://www.preskill.caltech.edu/ph229/">here</a>.</p>
+      <p>Alongside this, I continue to develop tensor network renormalization group methods for lower-dimensional gauge theories and spin models with continuous or discrete symmetries. Because these methods become computationally expensive in higher dimensions, much of my interest is in algorithms that extend their reach to a wide range of statistical models with sufficient accuracy. A long-term goal is to compute critical exponents in 3d models by approaching the QFT limit and comparing against the conformal bootstrap program and Monte Carlo methods. A related direction is to study models afflicted by the sign problem in conventional Monte Carlo — for instance at finite chemical potential or with a topological term (complex Euclidean action).</p>
+      <p>This builds on my earlier work: in my PhD I focused on supersymmetric gauge theories as non-perturbative formulations of string theory through gauge/gravity duality, especially finite-temperature maximally supersymmetric gauge theories studied with Monte Carlo methods to test and understand non-extremal black p-branes in dual supergravity — a numerical route to non-trivial checks of the AdS/CFT conjecture and to exploring away from the classical supergravity and planar limits. It was during that time that I began working with tensor network methods, which have remained central to my research since.</p>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section class="sec wrap" id="publications">
+    <div class="sec-head"><div>
+      <h2>Publications</h2>
+      <p class="sub"><b data-count-of="pub-list">46</b> papers, newest first</p>
+    </div></div>
+    <div class="sec-body panel rv">
+      <div class="features">
+        <a class="feature" href="publications.html">
+          <b>Papers, counted</b>Citations, co-authors, institutions and keywords, animated from the full record.
+          <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </a>
+        <a class="feature" href="story.html">
+          <b>The story behind each paper</b>How each project started, who did what, and what came next.
+          <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </a>
+      </div>
+      <p class="meta-note">Last updated: 07 November 2026. Please check <a href="https://inspirehep.net/authors/1597759">iNSPIRE-HEP</a> for the most up-to-date list.</p>
+      <div class="chips">
+        <a class="pill" href="gallery/best10.pdf">Top ten papers, with short descriptions</a>
+        <a class="pill" href="gallery/list_pubs.pdf">All titles and BibTeX</a>
+        <a class="pill" href="num.pdf">Papers per year</a>
+        <a class="pill" href="cit.pdf">Citations per paper</a>
+        <a class="pill" href="author.pdf">Authors per paper</a>
+        <a class="pill" href="month-wise.pdf">Month-wise</a>
+      </div>
+      <div class="listbar">
+        <label class="search"><span class="vh">Filter papers</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input type="search" placeholder="Filter by title, journal or year" data-filter-for="pub-list" autocomplete="off">
+        </label>
+        <span class="count" aria-live="polite"></span>
+      </div>
+      <ol class="items pubs" id="pub-list" reversed>
+        <li><span class="t">Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2612.17286">arXiv</a></span></li>
+        <li><span class="t">3+1 D SU(2) Yang–Mills lattice gauge theory with tree tensor networks — gauge observables, entanglement, and magic</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2612.04479">arXiv</a></span></li>
+        <li><span class="t">Nonlocal magic of fermions is bounded by entanglement fluctuations and is logarithmic for free fermions</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2611.07003">arXiv</a></span></li>
+        <li><span class="t">Non-stabilizerness and entanglement in (2+1)-dimensional SU(2) lattice gauge theory using tensor networks</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2609.28634">arXiv</a></span></li>
+        <li><span class="t">Efficient computation of real-time correlators using Pauli Propagation</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2607.24924">arXiv</a></span></li>
+        <li><span class="t">Ground state preparation of random all-to-all Hamiltonians using ADAPT-VQE</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2606.18339">arXiv</a></span></li>
+        <li><span class="t">Magic and entanglement in 1+1-dimensional SU(2) lattice gauge theory</span><span class="meta"><span class="where">Preprint (2026)</span><a href="https://arxiv.org/abs/2606.09971">arXiv</a></span></li>
+        <li><span class="t">Quantum simulation of massive Thirring and Gross–Neveu models for arbitrary number of flavors</span><span class="meta"><span class="where">Phys. Rev. D 113, 114508 (2026)</span><a href="https://arxiv.org/abs/2602.22313">arXiv</a><a href="papers/h7mq-cbz4.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor renormalization group approach to critical phenomena via symmetry-twisted partition functions</span><span class="meta"><span class="where">Phys. Rev. D 113, 074502 (2026)</span><a href="https://arxiv.org/abs/2601.02681">arXiv</a><a href="papers/PhysRevD113_074502(2026).pdf">PDF</a></span></li>
+        <li><span class="t">Hybrid continuous-discrete-variable quantum computing: a guide to utility</span><span class="meta"><span class="where">Preprint (2025)</span><a href="https://arxiv.org/abs/2511.13882">arXiv</a></span></li>
+        <li><span class="t">On Ising model in magnetic field on the lattice</span><span class="meta"><span class="where">Preprint (2025)</span><a href="https://arxiv.org/abs/2504.18744">arXiv</a></span></li>
+        <li><span class="t">Finite-temperature phase diagram of the Berenstein-Maldacena-Nastase matrix model on the lattice</span><span class="meta"><span class="where">Phys. Rev. D 111, 094516 (2025)</span><a href="https://arxiv.org/abs/2412.13407">arXiv</a><a href="papers/PhysRevD.111.094516.pdf">PDF</a></span></li>
+        <li><span class="t">Real-Time Scattering in Ising Field Theory using Matrix Product States</span><span class="meta"><span class="where">Phys. Rev. Res. 7, 023266 (2025)</span><a href="https://arxiv.org/abs/2411.13645">arXiv</a><a href="papers/PhysRevRes.7.023266.pdf">PDF</a></span></li>
+        <li><span class="t">Quantum computation of SU(2) lattice gauge theory with continuous variables</span><span class="meta"><span class="where">JHEP 06 (2025) 084</span><a href="https://arxiv.org/abs/2410.14580">arXiv</a><a href="papers/JHEP06(2025)084.pdf">PDF</a></span></li>
+        <li><span class="t">Sparsity dependence of Krylov state complexity in the SYK model</span><span class="meta"><span class="where">Phys. Rev. D 112, 046017 (2025)</span><a href="https://arxiv.org/abs/2407.20569">arXiv</a><a href="papers/PhysRevD112_046017(2025).pdf">PDF</a></span></li>
+        <li><span class="t">Thermal state preparation of the SYK model using a variational quantum algorithm</span><span class="meta"><span class="where">Preprint (2024)</span><a href="https://arxiv.org/abs/2406.15545">arXiv</a></span></li>
+        <li><span class="t">SU(2) principal chiral model with tensor renormalization group on a cubic lattice</span><span class="meta"><span class="where">Phys. Rev. D 110, 034519 (2024)</span><a href="https://arxiv.org/abs/2406.10081">arXiv</a><a href="papers/PhysRevD.110.034519.pdf">PDF</a></span></li>
+        <li><span class="t">Phase diagram of generalized XY model using tensor renormalization group</span><span class="meta"><span class="where">Phys. Rev. D 110, 034504 (2024)</span><a href="https://arxiv.org/abs/2404.17504">arXiv</a><a href="papers/PhysRevD.110.034504.pdf">PDF</a></span></li>
+        <li><span class="t">Hamiltonian simulation of minimal holographic sparsified SYK model</span><span class="meta"><span class="where">Nucl. Phys. B 1012, 116815 (2025)</span><a href="https://arxiv.org/abs/2404.14784">arXiv</a><a href="papers/NPB_1012_2025_116815.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor renormalization group study of 3D principal chiral model</span><span class="meta"><span class="where">PoS LATTICE2023 (2024) 355</span><a href="https://arxiv.org/abs/2312.11649">arXiv</a><a href="papers/LATTICE2023_355.pdf">PDF</a></span></li>
+        <li><span class="t">Nonperturbative phase diagram of two-dimensional $\mathcal{N} = (2,2)$ super-Yang-Mills theory</span><span class="meta"><span class="where">Phys. Rev. D 110, 054507 (2024)</span><a href="https://arxiv.org/abs/2312.04980">arXiv</a><a href="papers/PhysRevD.110.054507.pdf">PDF</a></span></li>
+        <li><span class="t">Sachdev-Ye-Kitaev model on a noisy quantum computer</span><span class="meta"><span class="where">Phys. Rev. D 109, 105002 (2024)</span><a href="https://arxiv.org/abs/2311.17991">arXiv</a><a href="papers/PhysRevD.109.105002.pdf">PDF</a></span></li>
+        <li><span class="t">Continuous variable quantum computation of the O(3) model in 1+1 dimensions</span><span class="meta"><span class="where">Phys. Rev. A 109, 052412 (2024)</span><a href="https://arxiv.org/abs/2310.12512">arXiv</a><a href="papers/PhysRevA.109.052412.pdf">PDF</a></span></li>
+        <li><span class="t">Quantum computations of the O(3) model using qumodes</span><span class="meta"><span class="where">PoS LATTICE2023 (2024) 230</span><a href="https://arxiv.org/abs/2308.06946">arXiv</a><a href="papers/LATTICE2023_230.pdf">PDF</a></span></li>
+        <li><span class="t">GPU-Acceleration of Tensor Renormalization with PyTorch using CUDA</span><span class="meta"><span class="where">Comput. Phys. Commun. 294, 108941 (2024)</span><a href="https://arxiv.org/abs/2306.00358">arXiv</a><a href="papers/CPC294(2024)108941.pdf">PDF</a></span></li>
+        <li><span class="t">Notes on Quantum Computation and Information</span><span class="meta"><span class="where">Preprint (2023)</span><a href="https://arxiv.org/abs/2301.09679">arXiv</a></span></li>
+        <li><span class="t">Supersymmetric Wilson loops on the lattice in the large $N$ limit</span><span class="meta"><span class="where">Eur. Phys. J. ST 232, 355 (2023)</span><a href="papers/EPJST_paper.pdf">PDF</a></span></li>
+        <li><span class="t">Non-perturbative phase structure of the bosonic BMN matrix model</span><span class="meta"><span class="where">JHEP 05 (2022) 169</span><a href="https://arxiv.org/abs/2201.08791">arXiv</a><a href="papers/JHEP05(2022)169.pdf">PDF</a></span></li>
+        <li><span class="t">Thermal phase structure of dimensionally reduced super-Yang–Mills</span><span class="meta"><span class="where">PoS LATTICE2021 (2022) 187</span><a href="https://arxiv.org/abs/2201.03097">arXiv</a><a href="papers/LATTICE2021_187.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor renormalization of three-dimensional Potts model</span><span class="meta"><span class="where">Preprint (2022)</span><a href="https://arxiv.org/abs/2201.01789">arXiv</a></span></li>
+        <li><span class="t">Introduction to Monte Carlo for Matrix Models</span><span class="meta"><span class="where">SciPost Phys. Lect. Notes 46 (2022)</span><a href="https://arxiv.org/abs/2111.02410">arXiv</a><a href="papers/SciPostPhysLectNotes_46.pdf">PDF</a></span></li>
+        <li><span class="t">Large-$N$ limit of two-dimensional Yang–Mills theory with four supercharges</span><span class="meta"><span class="where">PoS LATTICE2021 (2022) 433</span><a href="https://arxiv.org/abs/2109.01001">arXiv</a><a href="papers/LATTICE2021_433.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor renormalization group study of the 3d O(2) model</span><span class="meta"><span class="where">Phys. Rev. D 104, 094517 (2021)</span><a href="https://arxiv.org/abs/2105.08066">arXiv</a><a href="papers/PhysRevD.104.094517.pdf">PDF</a></span></li>
+        <li><span class="t">Three-dimensional super-Yang-Mills theory on the lattice and dual black branes</span><span class="meta"><span class="where">Phys. Rev. D 102, 106009 (2020)</span><a href="https://arxiv.org/abs/2010.00026">arXiv</a><a href="papers/PhysRevD.102.106009.pdf">PDF</a></span></li>
+        <li><span class="t">Positive geometries for all scalar theories from twisted intersection theory</span><span class="meta"><span class="where">Phys. Rev. Res. 2, 033119 (2020)</span><a href="https://arxiv.org/abs/2006.15359">arXiv</a><a href="papers/PhysRevResearch.2.033119.pdf">PDF</a></span></li>
+        <li><span class="t">Critical analysis of two-dimensional classical XY model using tensor renormalization group</span><span class="meta"><span class="where">J. Stat. Mech. (2020) 083203</span><a href="https://arxiv.org/abs/2004.06314">arXiv</a><a href="papers/JStatMech2020_083203.pdf">PDF</a></span></li>
+        <li><span class="t">Thermal phase structure of a supersymmetric matrix model</span><span class="meta"><span class="where">PoS LATTICE2019 (2020) 069</span><a href="https://arxiv.org/abs/2003.01298">arXiv</a><a href="papers/LATTICE2019_069.pdf">PDF</a></span></li>
+        <li><span class="t">Finite $N$ unitary matrix models</span><span class="meta"><span class="where">Preprint (2020)</span><a href="https://arxiv.org/abs/2003.00341">arXiv</a></span></li>
+        <li><span class="t">Tensor renormalization group study of the non-Abelian Higgs model in two dimensions</span><span class="meta"><span class="where">Phys. Rev. D 99, 114507 (2019)</span><a href="https://arxiv.org/abs/1901.11443">arXiv</a><a href="papers/PhysRevD.99.114507.pdf">PDF</a></span></li>
+        <li><span class="t">Lattice quantum gravity with scalar fields</span><span class="meta"><span class="where">PoS LATTICE2018 (2018) 043</span><a href="https://arxiv.org/abs/1810.09946">arXiv</a><a href="papers/LATTICE2018_043.pdf">PDF</a></span></li>
+        <li><span class="t">The properties of D1-branes from lattice super-Yang-Mills theory using gauge/gravity duality</span><span class="meta"><span class="where">PoS LATTICE2018 (2018) 308</span><a href="https://arxiv.org/abs/1809.00797">arXiv</a><a href="papers/LATTICE2018_308.pdf">PDF</a></span></li>
+        <li><span class="t">On the removal of the trace mode in lattice $\mathcal{N} = 4$ super Yang-Mills theory</span><span class="meta"><span class="where">Phys. Rev. D 98, 095017 (2018)</span><a href="https://arxiv.org/abs/1808.04735">arXiv</a><a href="papers/PhysRevD.98.095017.pdf">PDF</a></span></li>
+        <li><span class="t">Nonperturbative study of dynamical SUSY breaking in $\mathcal{N} = (2,2)$ Yang-Mills theory</span><span class="meta"><span class="where">Phys. Rev. D 97, 054504 (2018)</span><a href="https://arxiv.org/abs/1801.00012">arXiv</a><a href="papers/PhysRevD.97.054504.pdf">PDF</a></span></li>
+        <li><span class="t">Truncation of lattice $\mathcal{N} = 4$ super Yang-Mills</span><span class="meta"><span class="where">EPJ Web Conf. 175, 11008 (2018)</span><a href="papers/epjconf_lattice2018_11008.pdf">PDF</a></span></li>
+        <li><span class="t">Testing the holographic principle using lattice simulations</span><span class="meta"><span class="where">EPJ Web Conf. 175, 08004 (2018)</span><a href="https://arxiv.org/abs/1710.06398">arXiv</a><a href="papers/epjconf_lattice2018_08004.pdf">PDF</a></span></li>
+        <li><span class="t">Testing holography using the lattice with super-Yang-Mills theory on a 2-torus</span><span class="meta"><span class="where">Phys. Rev. D 97, 086020 (2018)</span><a href="https://arxiv.org/abs/1709.07025">arXiv</a><a href="papers/PhysRevD.97.086020.pdf">PDF</a></span></li>
+      </ol>
+      <p class="empty" hidden>No paper matches that filter.</p>
+    </div>
+  </section>
+
+  <!-- Talks -->
+  <section class="sec wrap" id="talks">
+    <div class="sec-head"><div>
+      <h2>Talks</h2>
+      <p class="sub"><b data-count-of="talk-list">59</b> talks and lectures. Last updated: August 2026.</p>
+    </div></div>
+    <div class="sec-body panel rv">
+      <div class="listbar">
+        <label class="search"><span class="vh">Filter talks</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input type="search" placeholder="Filter by title, place or year" data-filter-for="talk-list" autocomplete="off">
+        </label>
+        <span class="count" aria-live="polite"></span>
+      </div>
+      <ol class="items talks" id="talk-list" reversed data-show="12">
+        <li><span class="t">Probing magic and entanglement in 1+1-dimensional SU(2) Hamiltonian lattice gauge theory, Lattice 2026, University of Maryland, MD, USA — July 28, 2026</span></li>
+        <li><span class="t">Quantum computation of massive four-fermion models in 1+1 dimensions for arbitrary flavor number, APS Global Summit, Denver, CO, USA — March 18, 2026</span></li>
+        <li><span class="t">Classical and quantum computing for problems in physics Illinois State University, Normal, IL, USA — February 02, 2026</span></li>
+        <li><span class="t">From qubits and qumodes to quantum fields: quantum information for quantum field theory Lawrence Berkeley Lab, Berkeley, CA, USA — December 01, 2025</span></li>
+        <li><span class="t">Quantum computation of random Hamiltonians Hybrid CV/DV Retreat Meeting, Friday Institute, NC State University, Raleigh, NC, USA October 13, 2025</span></li>
+        <li><span class="t">Quantum gravity on noisy quantum computers APS Global Summit, Anaheim, CA, USA March 17, 2025</span></li>
+        <li><span class="t">Probing Fundamental Physics in the Age of Quantum Information Processing, Tennessee Knoxville, USA March 13, 2025</span></li>
+        <li><span class="t">Real-time scattering in Ising field theory Brookhaven National Laboratory, Upton, NY, February 13, 2025</span></li>
+        <li><span class="t">Krylov complexity for quantum chaos on quantum computer, CFNS Workshop, Stony Brook University, NY, USA February 12, 2025</span></li>
+        <li><span class="t">Scattering in Ising field theory UC Berkeley/LBNL Nuclear Theory Seminar, Berkeley, CA, USA [Online] January 29, 2025</span></li>
+        <li><span class="t">Probing fundamental physics in a new era of computation University of Miami, USA January 22, 2025</span></li>
+        <li><span class="t">State preparation and operator growth of SYK model on IBM quantum computer (November 17, 2024) - Tensor Network 2024 workshop, Ishikawa, Japan [Online]</span></li>
+        <li><span class="t">Thermal state preparation and dynamics of random all-to-all fermionic model (July 17, 2024) - Talk at Massachusetts Institute of Technology (MIT), C2QA meeting, Boston, USA</span></li>
+        <li><span class="t">Introduction to tensor networks (29-30 April, 2 May 2024) - University of Pretoria, South Africa</span></li>
+        <li><span class="t">Quantum computing for quantum many-body systems (17 April, 2024) - William & Mary, VA, USA</span></li>
+        <li><span class="t">Approaches to universal quantum computing for spin and gauge models (16 April, 2024) - University of Iowa</span></li>
+        <li><span class="t">Random dense Hamiltonians on current noisy quantum computers (28 March, 2024) - University of Maryland</span></li>
+        <li><span class="t">Extracting some Physics with IBM's 127-qubit quantum processor (13 March, 2024) - Jefferson Lab</span></li>
+        <li><span class="t">Real-time dynamics of SYK model on a noisy quantum computer (05 March, 2024) - Workshop on 'Toward quantum simulation of gauge/gravity duality and lattice gauge theory', Queen Mary University of London (Online)</span><span class="meta"><a href="talks/QML_050324.pdf">PDF</a></span></li>
+        <li><span class="t">SYK model on a noisy quantum computer (06 February, 2024) - Indian Institute of Science (IISc), Bangalore, India</span><span class="meta"><a href="talks/IISc060224.pdf">PDF</a></span></li>
+        <li><span class="t">Quantum Computation of the O(3) model using qumodes (02 August, 2023) - Lattice 2023, Fermilab, USA</span></li>
+        <li><span class="t">Computation with Quantum Mechanics (June 20, 2023) - Set of two lectures at Quantum Computation Bootcamp, Jefferson Lab, USA</span></li>
+        <li><span class="t">Can quantum computation improve our understanding of quantum fields? (June 7, 2023) - Set of two lectures at HUGS 2023 Summer School, Jefferson Lab, USA</span></li>
+        <li><span class="t">Non-linear sigma models using quantum computation (May 30, 2023) at C2QA Meeting, New York City, USA</span></li>
+        <li><span class="t">Introduction to Quantum Computing methods in Physics (April 27, 2023) at Tata Institute, Mumbai, India (Online)</span><span class="meta"><a href="talks/TIFR_270423.pdf">PDF</a></span></li>
+        <li><span class="t">Aspects of Classical and Quantum Computing of Quantum Many-Body Systems (February 10, 2023) at Ashoka University (Online)</span><span class="meta"><a href="talks/Ashoka_100223.pdf">PDF</a></span></li>
+        <li><span class="t">Classical computation using tensor networks and quantum computation with qubits and qumodes (November 14, 2022) at Jefferson Lab, USA</span></li>
+        <li><span class="t">Application of tensor methods to real-space renormalization and real-time study of field theories (October 31, 2022) at Brookhaven National Lab, USA (Online)</span></li>
+        <li><span class="t">New tools for old problems in spin and gauge models on the lattice (October 12, 2022) at IIT Hyderabad, India (Online)</span></li>
+        <li><span class="t">Some old problems on the lattice using tensors (August 26, 2022) at NUMSTRINGS 2022 conference at ICTS, India</span></li>
+        <li><span class="t">Introduction to Quantum Computation using QISKIT (June 21 and 22, 2022) at Rensselaer Polytechnic Institute, Troy, USA (Online)</span></li>
+        <li><span class="t">New approach to continuous spin models in two and three dimensions (May 17, 2022) at APTCP, Pohang, South Korea (Online)</span></li>
+        <li><span class="t">Holography with large matrices on the lattice (March 24, 2022) at UNAM, Mexico City, Mexico</span></li>
+        <li><span class="t">Large N matrix models using Monte Carlo and Bootstrap (February 22, 2022) at University of Surrey, UK (Online)</span></li>
+        <li><span class="t">Introduction to tensor networks and spin systems (January 11, 2022) at Azim Premji University, Bengaluru, India (Online)</span></li>
+        <li><span class="t">Tensor networks and spin models (December 7, 2021) - at Indian Institute of Science Education and Research (IISER), Mohali, India (Online)</span><span class="meta"><a href="talks/IISERM_071221.pdf">PDF</a></span></li>
+        <li><span class="t">Real-space tensor renormalization for spin models in three dimensions - November 19, 2021 at Perimeter Institute</span></li>
+        <li><span class="t">Solving matrix models at large and finite N (June 28 and 29, 2021) - Two lectures for Summer School 2021 at Rensselaer Polytechnic Institute, USA (Online due to COVID-19 pandemic)</span><span class="meta"><a href="talks/RPI_2021_Lec1_2.pdf">PDF</a></span></li>
+        <li><span class="t">Holographic gauge theories on the lattice - June 23, 2021 at Dublin Institute for Advanced Studies, Dublin, Ireland (Online via Zoom due to COVID-19 pandemic)</span><span class="meta"><a href="talks/DIAS_230621.pdf">PDF</a></span></li>
+        <li><span class="t">Old and new methods for new and old problems in Physics - March 8, 2021 at Indian Institute of Technology (IIT) Madras (Online via Zoom due to COVID-19 pandemic)</span><span class="meta"><a href="talks/Collo_IITM.pdf">PDF</a></span></li>
+        <li><span class="t">Probing holographic dualities with lattice supersymmetric Yang-Mills theories - February 25, 2021 at Massachusetts Institute of Technology (Online via Zoom due to COVID-19 pandemic)</span><span class="meta"><a href="talks/MIT_v2.pdf">PDF</a><a href="http://y2u.be/fO8A18uwYIM">YouTube</a></span></li>
+        <li><span class="t">New tool for old problems — Tensor network approach to spin models and gauge theories - October 14, 2020 at University of Liverpool, UK (Online via Zoom due to COVID-19 pandemic)</span><span class="meta"><a href="talks/Seminar_v2.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor Networks: Algorithm & Applications — June 10 and 11, 2020 – Two lectures [1.5 hours each] for CyberTraining Summer School 2020 at Rensselaer Polytechnic Institute, USA (Online due to COVID-19 pandemic)</span><span class="meta"><a href="talks/cs2020.pdf">PDF</a></span></li>
+        <li><span class="t">Holographic aspects of supersymmetric gauge theories – October 4, 2019 - Perimeter Institute</span></li>
+        <li><span class="t">Numerical Approaches to Holography — August 28, 2019 - Seminar at Ashoka University, Sonipat, India</span><span class="meta"><a href="talks/Ashoka280819.pdf">PDF</a></span></li>
+        <li><span class="t">Numerical Approaches to Holography — August 08, 2019 - Seminar at Indian Institute of Science Education and Research (IISER), Mohali, India</span></li>
+        <li><span class="t">Holography, large $N$, and supersymmetry on the lattice — April 02, 2019 - Ph.D. thesis defense</span><span class="meta"><a href="talks/talk_v1_phd.pdf">PDF</a></span></li>
+        <li><span class="t">Fundamentals of Quantum Entropy — March 29, 2019</span></li>
+        <li><span class="t">Holographic dualities and tensor renormalization group study of gauge theories — March 11, 2019 - Interdisciplinary Quantum Fields and Strings + Tensor Networks Initiative invited talk at Perimeter Institute</span><span class="meta"><a href="talks/PI_2019.pdf">PDF</a><a href="https://www.perimeterinstitute.ca/videos/interdisciplinary-seminar-holographic-dualities-and-tensor-renormalization-group-study-gauge">PIRSA</a></span></li>
+        <li><span class="t">Matrix Models — December 7, 2018 - Theory HEP Group talk at Syracuse University</span></li>
+        <li><span class="t">Lattice gravity and scalar fields — July 23, 2018 at Annual Lattice Conference 2018, Michigan, USA</span><span class="meta"><a href="talks/edt.pdf">PDF</a></span></li>
+        <li><span class="t">Supersymmetry breaking and gauge/gravity duality on the lattice — April 06, 2018 - Lattice beyond Standard Model 2018 at UC Boulder, Colorado</span><span class="meta"><a href="talks/lbsm18_jha.pdf">PDF</a></span></li>
+        <li><span class="t">Large $N$ gauge theories — March 09, 2018 - Theory HEP Group talk at Syracuse University</span></li>
+        <li><span class="t">Recent results from lattice supersymmetry in $2 \le d &lt; 4$ dimensions — January 31, 2018 - NUMSTRINGS I conference at ICTS, Bangalore</span><span class="meta"><a href="talks/talk_ICTS_v1.pdf">PDF</a><a href="https://www.youtube.com/watch?v=Zey6DAEiw0c">YouTube</a></span></li>
+        <li><span class="t">Testing gauge/gravity duality using lattice simulations — July 22, 2017 at Annual Lattice Conference 2017, Granada, Spain</span><span class="meta"><a href="talks/lattice2017_rgjha.pdf">PDF</a></span></li>
+        <li><span class="t">Testing holography through lattice simulations — April 04, 2017 at Quantum Gravity, String theory, and Holography conference at Yukawa Institute for Theoretical Physics, Kyoto, Japan</span><span class="meta"><a href="talks/kyoto_v1.pdf">PDF</a></span></li>
+        <li><span class="t">Maximally supersymmetric Yang-Mills and dual gravitational theories — October 07, 2016 - Theory HEP Group talk at Syracuse University</span></li>
+        <li><span class="t">Supersymmetry on the lattice — April 17, 2016 at the APS 2016 Meeting, Salt Lake City, Utah, USA</span></li>
+        <li><span class="t">Lattice studies of $ \mathcal{N} = (8,8)$ SYM - April 08, 2016 — Theory HEP Group talk at Syracuse University</span></li>
+      </ol>
+      <p class="empty" hidden>No talk matches that filter.</p>
+      <button class="more-btn" type="button" aria-controls="talk-list" aria-expanded="false" data-noun="talks"><span class="lbl">Show all talks</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section class="sec wrap" id="notes">
+    <div class="sec-head"><div>
+      <h2>Notes</h2>
+      <p class="sub">Notes and learning resources</p>
+    </div></div>
+    <div class="sec-body panel rv">
+      <ul class="items notes">
+        <li><span class="t">Notes on path integral approach to quantum mechanics due to Dirac/Feynman</span><span class="meta"><span class="where">May 2013</span><a href="notes/QMPI_Notes.pdf">PDF</a></span></li>
+        <li><span class="t">Short introduction to large N limit of gauge theories</span><span class="meta"><span class="where">November 2017</span><a href="notes/largeN.pdf">PDF</a></span></li>
+        <li><span class="t">Introduction to Quantum Computing</span><span class="meta"><a href="https://arxiv.org/abs/2301.09679">arXiv</a></span></li>
+        <li><span class="t">Short review on holographic matrix models + fuzzy spheres</span><span class="meta"><span class="where">December 2018</span><a href="notes/mm_notes.pdf">PDF</a></span></li>
+        <li><span class="t">Some scratch notes on Machine Learning</span><span class="meta"><a href="notes/v0_ML.pdf">PDF</a></span></li>
+        <li><span class="t">Some notes on topological field theory (TFT)</span><span class="meta"><span class="where">April 2015</span><a href="notes/tft_report.pdf">PDF</a></span></li>
+        <li><span class="t">A brief review of lattice supersymmetry</span><span class="meta"><span class="where">December 2014</span><a href="notes/F2014_rep.pdf">PDF</a></span></li>
+        <li><span class="t">Note on SUSY quantum mechanics</span><span class="meta"><span class="where">August 2014</span><a href="notes/susy_qm.pdf">PDF</a></span></li>
+        <li><span class="t">Short note on ABJM integrability and 3d SYM</span><span class="meta"><span class="where">September 2019</span><a href="notes/notes_SGT.pdf">PDF</a></span></li>
+        <li><span class="t">Collection of important toy models in physics</span><span class="meta"><span class="where">June 2025</span><a href="notes/physics_mod.pdf">PDF</a></span></li>
+        <li><span class="t">Tensor network lectures at RPI Summer School (using Python)</span><span class="meta"><span class="where">June 2020</span><a href="notes/notes_rpi.pdf">PDF</a></span></li>
+        <li><span class="t">Some worked out QFT problems in six parts from PhD days (circa 2015)</span><span class="meta"><a href="notes/last_qft_set.pdf">Part 1</a><a href="notes/set1.pdf">Part 2</a><a href="notes/set2.pdf">Part 3</a><a href="notes/set3.pdf">Part 4</a><a href="notes/set4.pdf">Part 5</a><a href="notes/QM_QFT.pdf">Part 6</a></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="sec wrap" id="projects">
+    <div class="sec-head"><div>
+      <h2>Some other cool stuff</h2>
+      <p class="sub">Machine learning and data analytics</p>
+    </div></div>
+    <div class="sec-body panel prose rv">
+      <p>I am also interested in machine learning (and data analytics), and my current research explores questions regarding the application of ML to problems in quantum physics. Here is a small collection of non-physics sample projects I have done — more on <a href="https://www.github.com/rgjha">GitHub</a>.</p>
+
+      <h3>EDA and data visualization</h3>
+      <p>Exploratory Data Analysis is the process of retrieving, processing, and "knowing" the data. The first figure comes from an analysis of my own flight routes since 2009 — most of those 14 years were spent traveling between India and where I did my PhD (New York) and postdoc (Toronto).</p>
+      <div class="features" style="margin-bottom:16px">
+        <a class="feature" href="flights.html">
+          <b>Flights, logged</b>My travel history since 2009, animated on a globe.
+          <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </a>
+      </div>
+      <p>The next shows about 1200 years of data predicting the day the cherry blossoms in Kyoto, Japan, inspired by a paper studying the effect of global warming on this annual event. The last compares statistical measures (accuracy, F1 score, precision, recall) across different algorithms. I mostly use Matplotlib, Plotly, and Seaborn, on Jupyter, Google Colab, or GCP.</p>
+      <div class="figrow">
+        <button type="button" data-lightbox="figs" data-figure><img src="gallery/map0.png" alt="Flight routes map" loading="lazy"></button>
+        <button type="button" data-lightbox="figs" data-figure><img src="gallery/cb.png" alt="Kyoto cherry blossom dates over 1200 years" loading="lazy"></button>
+        <button type="button" data-lightbox="figs" data-figure><img src="gallery/compare.png" alt="Comparison of accuracy, F1, precision, recall across algorithms" loading="lazy"></button>
+      </div>
+
+      <h3>Natural language processing</h3>
+      <p>NLP is the field of data science related to the analysis of text and speech. Below, a snapshot of a project determining whether a message is spam — cleaning data through punctuation removal, stop words, stemming/lemmatization, and tokenization using NLTK and spaCy — and a word cloud of quantum physics papers from the 1990s, built from the arXiv dataset: a short project to bring out the physicist in me.</p>
+      <div class="figrow">
+        <button type="button" data-lightbox="figs" data-figure><img src="gallery/spam.png" alt="Spam classification data cleaning pipeline" loading="lazy"></button>
+        <button type="button" data-lightbox="figs" data-figure><img src="gallery/phy1.png" alt="Word cloud of 1990s quantum physics arXiv papers" loading="lazy"></button>
+      </div>
+
+      <h3>Unsupervised and deep learning</h3>
+      <p>One of the most popular unsupervised algorithms is k-means clustering — grouping data points into distinct non-overlapping subgroups, useful for problems like customer segmentation. The first figure shows a five-cluster example for mall customer spending; the choice of k matters, and the elbow method helps make it. The second shows the classic LeNet convolutional architecture — repeating convolution and pooling layers before the dense layer — identifying a hand-drawn "8". The last classifies the single-channel fashion dataset with deep learning models in PyTorch.</p>
+      <div class="figrow">
+        <button type="button" data-lightbox="figs" data-figure><img src="gallery/kmeans1.png" alt="k-means clustering with five clusters" loading="lazy"></button>
+        <button type="button" data-lightbox="figs" data-figure><img src="gallery/lenet.png" alt="LeNet convolutional network architecture" loading="lazy"></button>
+        <button type="button" data-lightbox="figs" data-figure><img src="gallery/fashion.png" alt="Fashion dataset classification in PyTorch" loading="lazy"></button>
       </div>
     </div>
+  </section>
 
-    <div class="scope" style="align-self:center">
-      <div>
-        <span class="k">Positions</span>
-        <p>NC State University (2025-). Previously Jefferson Lab (2022–2025) and
-           Perimeter Institute (2019–2022). PhD, Syracuse University (2019).</p>
+  <!-- Photos -->
+  <section class="sec wrap" id="photos">
+    <div class="sec-head"><div>
+      <h2>Around the world</h2>
+      <p class="sub">Travel photos. Click one to see it larger.</p>
+    </div></div>
+    <div class="sec-body panel rv">
+      <div class="photos">
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/Goa-2000.webp" data-caption="Sinquerim Beach, Goa, India"><img src="gallery/web/Goa-900.webp" alt="Sinquerim Beach, Goa, India" width="768" height="510" loading="lazy" decoding="async"></button><figcaption>Sinquerim Beach, Goa, India</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/Japan1-2000.webp" data-caption="Miyajima Island, Japan"><img src="gallery/web/Japan1-900.webp" alt="Miyajima Island, Japan" width="768" height="510" loading="lazy" decoding="async"></button><figcaption>Miyajima Island, Japan</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/Greece1-2000.webp" data-caption="Athens, Greece"><img src="gallery/web/Greece1-900.webp" alt="Athens, Greece" width="768" height="511" loading="lazy" decoding="async"></button><figcaption>Athens, Greece</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/jaco-2000.webp" data-original="gallery/jaco.jpeg" data-caption="Jaco, Costa Rica"><img src="gallery/web/jaco-900.webp" alt="Jaco, Costa Rica" width="900" height="598" loading="lazy" decoding="async"></button><figcaption>Jaco, Costa Rica</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/paris-2000.webp" data-original="gallery/paris.jpeg" data-caption="Paris, France"><img src="gallery/web/paris-900.webp" alt="Paris, France" width="900" height="598" loading="lazy" decoding="async"></button><figcaption>Paris, France</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/london-2000.webp" data-original="gallery/london.jpeg" data-caption="London, United Kingdom"><img src="gallery/web/london-900.webp" alt="London, United Kingdom" width="900" height="629" loading="lazy" decoding="async"></button><figcaption>London, United Kingdom</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/oxford-2000.webp" data-original="gallery/oxford.jpeg" data-caption="Oxford, UK"><img src="gallery/web/oxford-900.webp" alt="Oxford, UK" width="900" height="598" loading="lazy" decoding="async"></button><figcaption>Oxford, UK</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/sfo-2000.webp" data-original="gallery/sfo.jpeg" data-caption="San Francisco, USA"><img src="gallery/web/sfo-900.webp" alt="San Francisco, USA" width="900" height="598" loading="lazy" decoding="async"></button><figcaption>San Francisco, USA</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/pitt-2000.webp" data-original="gallery/pitt.jpg" data-caption="Pittsburgh, USA"><img src="gallery/web/pitt-900.webp" alt="Pittsburgh, USA" width="900" height="516" loading="lazy" decoding="async"></button><figcaption>Pittsburgh, USA</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/seattle-2000.webp" data-original="gallery/seattle.jpeg" data-caption="Seattle, USA"><img src="gallery/web/seattle-900.webp" alt="Seattle, USA" width="900" height="675" loading="lazy" decoding="async"></button><figcaption>Seattle, USA</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/santo-2000.webp" data-original="gallery/santo.jpg" data-caption="Santorini, Greece"><img src="gallery/web/santo-900.webp" alt="Santorini, Greece" width="900" height="599" loading="lazy" decoding="async"></button><figcaption>Santorini, Greece</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/porto-2000.webp" data-original="gallery/porto.jpeg" data-caption="Porto, Portugal"><img src="gallery/web/porto-900.webp" alt="Porto, Portugal" width="900" height="599" loading="lazy" decoding="async"></button><figcaption>Porto, Portugal</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/chicago-2000.webp" data-original="gallery/chicago.jpeg" data-caption="Chicago, USA"><img src="gallery/web/chicago-900.webp" alt="Chicago, USA" width="900" height="598" loading="lazy" decoding="async"></button><figcaption>Chicago, USA</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/dublin-2000.webp" data-original="gallery/dublin.jpeg" data-caption="Dublin, Ireland"><img src="gallery/web/dublin-900.webp" alt="Dublin, Ireland" width="900" height="599" loading="lazy" decoding="async"></button><figcaption>Dublin, Ireland</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/mbay-2000.webp" data-original="gallery/mbay.jpeg" data-caption="Maracas Bay, Trinidad and Tobago"><img src="gallery/web/mbay-900.webp" alt="Maracas Bay, Trinidad and Tobago" width="900" height="598" loading="lazy" decoding="async"></button><figcaption>Maracas Bay, Trinidad and Tobago</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/mal-2000.webp" data-original="gallery/mal.jpeg" data-caption="Maldives"><img src="gallery/web/mal-900.webp" alt="Maldives" width="900" height="598" loading="lazy" decoding="async"></button><figcaption>Maldives</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/NYC1-2000.webp" data-caption="New York City, USA"><img src="gallery/web/NYC1-900.webp" alt="New York City, USA" width="768" height="511" loading="lazy" decoding="async"></button><figcaption>New York City, USA</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/Prague-2000.webp" data-caption="Prague, Czech Republic"><img src="gallery/web/Prague-900.webp" alt="Prague, Czech Republic" width="768" height="511" loading="lazy" decoding="async"></button><figcaption>Prague, Czech Republic</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/Lagos1-2000.webp" data-caption="Lagos, Portugal"><img src="gallery/web/Lagos1-900.webp" alt="Lagos, Portugal" width="900" height="599" loading="lazy" decoding="async"></button><figcaption>Lagos, Portugal</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/Boulder-2000.webp" data-caption="Boulder, USA"><img src="gallery/web/Boulder-900.webp" alt="Boulder, USA" width="768" height="510" loading="lazy" decoding="async"></button><figcaption>Boulder, USA</figcaption></figure>
+        <figure class="photo"><button type="button" data-lightbox="photos" data-full="gallery/web/NYS-2000.webp" data-caption="Whiteface Mountains, USA"><img src="gallery/web/NYS-900.webp" alt="Whiteface Mountains, USA" width="768" height="511" loading="lazy" decoding="async"></button><figcaption>Whiteface Mountains, USA</figcaption></figure>
       </div>
-      <div>
-        <span class="k">Find me</span>
-        <p><a href="https://scholar.google.com/citations?user=1-lEPu4AAAAJ&amp;hl=en&amp;oi=sra">Google Scholar</a> ·
-           <a href="https://orcid.org/0000-0003-2933-0102">ORCiD</a> ·
-           <a href="https://github.com/rgjha/">GitHub</a> ·
-           <a href="https://twitter.com/rgjha1989">Twitter</a> ·
-           <a href="https://inspirehep.net/authors/1597759">iNSPIRE-HEP</a></p>
-      </div>
-      <div>
-        <span class="k">Contact</span>
-        <p><a href="mailto:raghav.govind.jha@gmail.com">raghav.govind.jha@gmail.com</a><br>
-           <a href="mailto:raghavgjha@zohomail.com">raghavgjha@zohomail.com</a></p>
-      </div>
     </div>
-  </div>
-</header>
+  </section>
 
-<!-- ========================= 1. ABOUT ========================= -->
-<section class="section wrap" id="about" data-mood="0.9,0">
-  <div class="rail"><span>01</span></div>
-  <div class="col">
-    <h2 class="reveal">About</h2>
-
-    <figure class="portrait reveal">
-      <img src="gallery/p230826.jpeg" alt="Raghav Govind Jha">
-    </figure>
-
-    <p class="reveal">Hello! I am assistant research scholar in the Physics department at
-    NC State University, working on a wide range of problems in theoretical and computational
-    physics with
-    <a href="https://kemperlab.github.io">Lex Kemper</a>,
-    <a href="https://math.sciences.ncsu.edu/people/bnbakalo/">Bojko Bakalov</a>, and
-    <a href="https://yuanliu.group">Yuan Liu</a>, funded by a
-    <a href="https://research.ncsu.edu/nc-state-to-lead-doe-quantum-computing-research/">DOE project</a>.</p>
-
-    <p class="reveal">Before starting this position in September 2025, I was at
-    <a href="https://www.jlab.org">Jefferson Lab</a> for three years as postdoctoral researcher 
-    working on various aspects of quantum computing, utilizing both qubit-based and qumode-based approaches to universal
-    quantum computing. My research advisor at Jefferson Lab was Robert Edwards, an expert in
-    hadron spectroscopy and computational physics.</p>
-
-    <p class="reveal">Before coming to Jefferson Lab, I spent three years at the Perimeter
-    Institute for Theoretical Physics in Waterloo, Canada, where I worked under the guidance of
-    Pedro Vieira and Guifre Vidal as postdoctoral researcher partially funded by Simons Foundation. 
-    I completed my Ph.D. from Syracuse University in May 2019,
-    advised by Simon Catterall. My thesis explored problems in lattice field theory based on
-    Monte Carlo simulations, especially its application to the thermodynamics of black holes in
-    supergravity through the gauge/gravity duality.</p>
-
-    <p class="reveal">I grew up in different states of India (Darbhanga, Bihar, during
-    1993–1999 studying at Harrow English School, Heera Public School in Delhi from 1999 until 2001; 
-    and eventaully completing my high school education from DAV Multipurpose School, Sonipat, Haryana, 
-    from 2001 until 2007). I studied for my bachelor's degree in physics (with honours) at
-    <a href="https://www.ststephens.edu">St. Stephen's College, Delhi</a> while being a KVPY
-    (funded by the Department of Science and Technology, Government of India) scholar. In 2010,
-    I received a one-year Erasmus scholarship from the European Union to study for an MS at the
-    University of Paris-6 (now Sorbonne Université), writing my thesis on trilayer graphene
-    using ab-initio density functional theory calculations. I then moved back to India and
-    completed another MS in astroparticle physics from Bose Institute and St. Xavier's College
-    (2011–2013), with thesis research on Monte Carlo methods for the path integral approach to
-    quantum field theories. I was awarded the CSIR/UGC fellowship in my
-    final year of MSc by Government of India which I had to decline since 
-    I moved to the US for my PhD in 2013.</p>
-  </div>
-</section>
-
-<!-- ========================= 2. RESEARCH ========================= -->
-<section class="section wrap" id="research" data-mood="0.75,0">
-  <div class="rail"><span>02</span></div>
-  <div class="col">
-    <h2 class="reveal">Research</h2>
-
-    <div class="hinge reveal">
-      <span class="tag">For students</span>
-      <p>If you would like to work on a research project, please contact me. Until I get a
-      faculty position, I cannot write a reference letter for any of your future applications.
-      If you are still interested, I'd love to talk and discuss potential projects. I am
-      interested in various problems related to lattice gauge theory, tensor networks, discrete
-      and continuous variable approaches to quantum computing, machine learning such as RBM,
-      matrix models, computational complexity theory, variational algorithms like conventional
-      VQE and d-sparse VQE, Hamiltonian simulation, and quantum chaos. If you would rather work
-      on your own problem/project with me, I would be even more excited to learn and work with
-      you. Please email me at
-      <a href="mailto:raghavgjha@zohomail.com">raghavgjha@zohomail.com</a> or
-      <a href="mailto:raghav.govind.jha@gmail.com">raghav.govind.jha@gmail.com</a>.</p>
+  <footer class="foot wrap">
+    <nav aria-label="Footer">
+      <a href="#main">Back to top</a>
+      <a href="raghav_jha_cv.pdf">CV (PDF)</a>
+      <a href="https://scholar.google.com/citations?user=1-lEPu4AAAAJ&amp;hl=en&amp;oi=sra">Google Scholar</a>
+      <a href="https://github.com/rgjha/">GitHub</a>
+      <a href="mailto:raghav.govind.jha@gmail.com">Email</a>
+    </nav>
+    <div class="counter">
+      <a href="https://info.flagcounter.com/uR2Y"><img src="https://s01.flagcounter.com/countxl/uR2Y/bg_8AD4FF/txt_000000/border_CCCCCC/columns_4/maxflags_20/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
     </div>
-
-    <p class="reveal">My work right now centers on near-term quantum devices and the
-    application of quantum computation to quantum many-body problems, together with machine
-    learning approaches in physics such as neural quantum states (NQS). I am interested in how
-    far available and early fault-tolerant hardware can be pushed for problems in field theory
-    and many-body physics, and in the classical methods — tensor networks and learning-based
-    ansätze — that complement them. For those interested in quantum computing, I wrote a small
-    review a few years ago — <a href="https://arxiv.org/abs/2301.09679">on arXiv here</a> —
-    based on lectures given at the RPI Summer School (June 2022), the Hampton University
-    Graduate Studies (HUGS) program, and the Quantum Computing Bootcamp at Jefferson Lab
-    (June 2023). I highly recommend the notes (also an upcoming book published by Cambridge
-    University Press) by John Preskill, <a href="https://www.preskill.caltech.edu/ph229/">here</a>.</p>
-    <p class="reveal">Alongside this, I continue to develop tensor network renormalization group
-    methods for lower-dimensional gauge theories and spin models with continuous or discrete
-    symmetries. Because these methods become computationally expensive in higher dimensions,
-    much of my interest is in algorithms that extend their reach to a wide range of statistical
-    models with sufficient accuracy. A long-term goal is to compute critical exponents in 3d
-    models by approaching the QFT limit and comparing against the conformal bootstrap program
-    and Monte Carlo methods. A related direction is to study models afflicted by the sign
-    problem in conventional Monte Carlo — for instance at finite chemical potential or with a
-    topological term (complex Euclidean action).</p>
-    <p class="reveal">This builds on my earlier work: in my PhD I focused on supersymmetric gauge
-    theories as non-perturbative formulations of string theory through gauge/gravity duality,
-    especially finite-temperature maximally supersymmetric gauge theories studied with Monte
-    Carlo methods to test and understand non-extremal black p-branes in dual supergravity — a
-    numerical route to non-trivial checks of the AdS/CFT conjecture and to exploring away from
-    the classical supergravity and planar limits. It was during that time that I began working
-    with tensor network methods, which have remained central to my research since.</p>
-    
-  </div>
-</section>
-
-<!-- ========================= 3. PUBLICATIONS ========================= -->
-<section class="section wrap" id="publications" data-mood="0.95,0">
-  <div class="rail"><span>03</span></div>
-  <div class="col">
-    <h2 class="reveal">Publications</h2>
-
-    <a href="publications.html"> See animation and publication infomation with cool graphics! 
-
-    <p class="reveal note">Last updated: 07 November 2026. Please check
-    <a href="https://inspirehep.net/authors/1597759">iNSPIRE-HEP</a> for the most up-to-date
-    list. Top ten papers with short descriptions: <a href="gallery/best10.pdf">PDF</a>.
-    All papers title and BIB as a single file: <a href="gallery/list_pubs.pdf">PDF</a>. Charts:
-    <a href="num.pdf">papers per year</a> · <a href="cit.pdf">citations per paper</a> ·
-    <a href="author.pdf">authors per paper</a> · <a href="month-wise.pdf">month-wise</a>.</p>
-
-    <ol class="biglist reveal">
-
-      <li> Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Exci-
-      tation Spectra of 2D Quantum Magnets  <a href="https://arxiv.org/abs/2612.17286 "> (arXiv)
-      <li> 3+1 D SU(2) Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic <a href="https://arxiv.org/abs/2612.04479 "> (arXiv) </a></li>
-      <li> Nonlocal magic of fermions is bounded by entanglement fluctuations and is logarithmic for free fermions <a href="https://arxiv.org/abs/2611.07003 "> (arXiv) </a></li>
-      <li> Non-stabilizerness and entanglement in (2+1)-dimensional SU(2) lattice gauge theory using tensor networks <a href="https://arxiv.org/abs/2609.28634 "> (arXiv) </a></li>
-      <li> Efficient computation of real-time correlators using Pauli Propagation <a href="https://arxiv.org/abs/2607.24924 "> (arXiv) </a></li>
-      <li> Ground state preparation of random all-to-all Hamiltonians using ADAPT-VQE <a href="https://arxiv.org/abs/2606.18339 "> (arXiv) </a></li>
-      <li>Efficient computation of real-time correlators using Pauli Propagation <a href="https://arxiv.org/abs/2607.24924"> (arXiv) </a></li>
-      <li>Ground state preparation of random all-to-all Hamiltonians using ADAPT-VQE <a href="https://arxiv.org/abs/2606.18339 "> (arXiv) </a></li>
-      <li>Magic and entanglement in 1+1-dimensional SU(2) lattice gauge theory <a href="https://arxiv.org/abs/2606.09971"> (arXiv) </a></li>
-      <li>Quantum simulation of massive Thirring and Gross–Neveu models for arbitrary number of flavors (<a href="papers/h7mq-cbz4.pdf"> Phys.Rev.D. </a>) </a></li>
-      <li>Tensor renormalization group approach to critical phenomena via symmetry-twisted partition functions (<a href="papers/PhysRevD113_074502(2026).pdf"> Phys.Rev.D </a>) </a></li>
-      <li>Hybrid continuous-discrete-variable quantum computing: a guide to utility <a href="https://arxiv.org/abs/2511.13882"> (arXiv) </a></li>
-      <li>On Ising model in magnetic field on the lattice <a href="https://arxiv.org/abs/2504.18744"> (arXiv) </a></li>
-      <li>Finite-temperature phase diagram of the Berenstein-Maldacena-Nastase matrix model on the lattice (<a href="papers/PhysRevD.111.094516.pdf"> Phys.Rev.D </a>) </a></li>
-      <li>Real-Time Scattering in Ising Field Theory using Matrix Product States (<a href="papers/PhysRevRes.7.023266.pdf "> Phys.Rev.Research </a>) </a></li>
-      <li>Quantum computation of SU(2) lattice gauge theory with continuous variables (<a href="papers/JHEP06(2025)084.pdf"> JHEP </a>) </a></li>
-      <li>Sparsity dependence of Krylov state complexity in the SYK model (<a href="papers/PhysRevD112_046017(2025).pdf"> Phys.Rev.D </a>) </a></li>
-      <li>Thermal state preparation of the SYK model using a variational quantum algorithm <a href="https://arxiv.org/abs/2406.15545"> (arXiv) </a></li>
-      <li>SU(2) principal chiral model with tensor renormalization group on a cubic lattice <a href="https://arxiv.org/abs/2406.10081"> (<a href="papers/PhysRevD.110.034519.pdf "> Phys.Rev.D </a>) </a></li>
-      <li>Phase diagram of generalized XY model using tensor renormalization group <a href="https://arxiv.org/abs/2404.17504"> (<a href="papers/PhysRevD.110.034504.pdf"> Phys.Rev.D </a>) </a></li>
-      <li>Hamiltonian simulation of minimal holographic sparsified SYK model <a href="https://arxiv.org/abs/2404.14784"> (<a href="papers/NPB_1012_2025_116815.pdf"> Nucl.Phys.B </a>) </a></li>
-      <li>Tensor renormalization group study of 3D principal chiral model <a href="https://arxiv.org/abs/2312.11649"> (<a href="papers/LATTICE2023_355.pdf"> POS </a>) </a></li>
-      <li>Nonperturbative phase diagram of two-dimensional $\mathcal{N} = (2,2)$ super-Yang-Mills theory <a href="https://arxiv.org/abs/2312.04980"> (<a href="papers/PhysRevD.110.054507.pdf"> Phys.Rev.D </a>) </a></li>
-      <li>Sachdev-Ye-Kitaev model on a noisy quantum computer <a href="https://arxiv.org/abs/2311.17991"> (<a href="papers/PhysRevD.109.105002.pdf"> Phys.Rev.D </a>) </a></li>
-      <li>Continuous variable quantum computation of the O(3) model in 1+1 dimensions <a href="https://arxiv.org/abs/2310.12512"> (<a href="papers/PhysRevA.109.052412.pdf"> Phys.Rev.A </a>)</li>
-      <li>Quantum computations of the O(3) model using qumodes <a href="https://arxiv.org/abs/2308.06946"> (arXiv) </a> (<a href="papers/LATTICE2023_230.pdf"> POS </a>)</li>
-      <li>GPU-Acceleration of Tensor Renormalization with PyTorch using CUDA <a href="https://arxiv.org/abs/2306.00358"> (arXiv) </a> (<a href="papers/CPC294(2024)108941.pdf"> Computer Phys. Comm. </a>)</li>
-      <li>Notes on Quantum Computation and Information <a href="https://arxiv.org/abs/2301.09679"> (arXiv) </a></li>
-      <li>Supersymmetric Wilson loops on the lattice in the large $N$ limit <a href="papers/EPJST_paper.pdf"> (EPJST) </a></li>
-      <li>Non-perturbative phase structure of the bosonic BMN matrix model <a href="https://arxiv.org/abs/2201.08791"> (arXiv) </a> (<a href="papers/JHEP05(2022)169.pdf"> JHEP </a>)</li>
-      <li>Thermal phase structure of dimensionally reduced super-Yang--Mills <a href="https://arxiv.org/abs/2201.03097"> (arXiv) </a> (<a href="papers/LATTICE2021_187.pdf">POS</a>)</li>
-      <li>Tensor renormalization of three-dimensional Potts model <a href="https://arxiv.org/abs/2201.01789"> (arXiv) </a></li>
-      <li>Introduction to Monte Carlo for Matrix Models <a href="https://arxiv.org/abs/2111.02410"> (arXiv) </a> (<a href="papers/SciPostPhysLectNotes_46.pdf">SciPost Lecture Notes</a>)</li>
-      <li>Large-$N$ limit of two-dimensional Yang--Mills theory with four supercharges <a href="https://arxiv.org/abs/2109.01001"> (arXiv) </a> (<a href="papers/LATTICE2021_433.pdf">POS</a>)</li>
-      <li>Tensor renormalization group study of the 3d O(2) model <a href="https://arxiv.org/abs/2105.08066"> (arXiv) </a> (<a href="papers/PhysRevD.104.094517.pdf">Phys. Rev. D</a>)</li>
-      <li>Three-dimensional super-Yang-Mills theory on the lattice and dual black branes <a href="https://arxiv.org/abs/2010.00026"> (arXiv) </a> (<a href="papers/PhysRevD.102.106009.pdf">Phys. Rev. D</a>)</li>
-      <li>Positive geometries for all scalar theories from twisted intersection theory <a href="https://arxiv.org/abs/2006.15359"> (arXiv) </a> (<a href="papers/PhysRevResearch.2.033119.pdf">Phys. Rev. Research</a>)</li>
-      <li>Critical analysis of two-dimensional classical XY model using tensor renormalization group <a href="https://arxiv.org/abs/2004.06314"> (arXiv) </a> (<a href="papers/JStatMech2020_083203.pdf">JSTAT</a>)</li>
-      <li>Thermal phase structure of a supersymmetric matrix model <a href="https://arxiv.org/abs/2003.01298"> (arXiv) </a> (<a href="papers/LATTICE2019_069.pdf"> POS </a>)</li>
-      <li>Finite $N$ unitary matrix models <a href="https://arxiv.org/abs/2003.00341"> (arXiv) </a></li>
-      <li>Tensor renormalization group study of the non-Abelian Higgs model in two dimensions <a href="https://arxiv.org/abs/1901.11443"> (arXiv) </a> (<a href="papers/PhysRevD.99.114507.pdf">Phys. Rev. D</a>)</li>
-      <li>Lattice quantum gravity with scalar fields <a href="https://arxiv.org/abs/1810.09946"> (arXiv) </a> (<a href="papers/LATTICE2018_043.pdf">POS</a>)</li>
-      <li>The properties of D1-branes from lattice super-Yang-Mills theory using gauge/gravity duality <a href="https://arxiv.org/abs/1809.00797"> (arXiv) </a> (<a href="papers/LATTICE2018_308.pdf">POS</a>)</li>
-      <li>On the removal of the trace mode in lattice $\mathcal{N} = 4$ super Yang-Mills theory <a href="https://arxiv.org/abs/1808.04735"> (arXiv) </a> (<a href="papers/PhysRevD.98.095017.pdf">Phys. Rev. D</a>)</li>
-      <li>Nonperturbative study of dynamical SUSY breaking in $\mathcal{N} = (2,2)$ Yang-Mills theory <a href="https://arxiv.org/abs/1801.00012"> (arXiv) </a> (<a href="papers/PhysRevD.97.054504.pdf">Phys. Rev. D</a>)</li>
-      <li>Truncation of lattice $\mathcal{N} = 4$ super Yang-Mills (<a href="papers/epjconf_lattice2018_11008.pdf"> EPJC </a>)</li>
-      <li>Testing the holographic principle using lattice simulations <a href="https://arxiv.org/abs/1710.06398"> (arXiv) </a> (<a href="papers/epjconf_lattice2018_08004.pdf"> EPJC </a>)</li>
-      <li>Testing holography using the lattice with super-Yang-Mills theory on a 2-torus <a href="https://arxiv.org/abs/1709.07025"> (arXiv) </a> (<a href="papers/PhysRevD.97.086020.pdf">Phys. Rev. D</a>)</li>
-    </ol>
-  </div>
-</section>
-
-<!-- ========================= 4. TALKS ========================= -->
-<section class="section wrap" id="talks" data-mood="0.7,0">
-  <div class="rail"><span>04</span></div>
-  <div class="col">
-    <h2 class="reveal">Talks</h2>
-    <p class="reveal note">Last updated: August 2026.</p>
-
-    <ol class="biglist talks reveal">
-      <li> Probing magic and entanglement in 1+1-dimensional SU(2) Hamiltonian lattice gauge theory, Lattice 2026, University of Maryland, MD, USA -- July 28, 2026
-<li>  Quantum computation of massive four-fermion models in 1+1- dimensions for arbitrary flavor number, APS Global Summit, Denver, CO, USA -- March 18, 2026
-<li>  Classical and quantum computing for problems in physics Illinois State University, Normal, IL, USA -- February 02, 2026
-<li>  From qubits and qumodes to quantum fields: quantum information for quantum field theory Lawrence Berkeley Lab, Berkeley, CA, USA -- December 01, 2025 
-<li>  Quantum computation of random Hamiltonians Hybrid CV/DV Retreat Meeting, Friday Institute, NC State University, Raleigh, NC, USA October 13, 2025
-<li>  Quantum gravity on noisy quantum computers APS Global Summit, Anaheim, CA, USA March 17, 2025
-<li>  Probing Fundamental Physics in the Age of Quantum Information Processing, Tennessee Knoxville, USA March 13, 2025 
-<li>  Real-time scattering in Ising field theory Brookhaven National Laboratory, Upton, NY, February 13, 2025 
-<li>  Krylov complexity for quantum chaos on quantum computer, CFNS Workshop, Stony Brook University, NY, USA February 12, 2025
-<li>  Scattering in Ising field theory UC Berkeley/LBNL Nuclear Theory Seminar, Berkeley, CA, USA [Online] January 29, 2025
-<li>  Probing fundamental physics in a new era of computation University of Miami, USA January 22, 2025
-      <li>State preparation and operator growth of SYK model on IBM quantum computer (November 17, 2024) - Tensor Network 2024 workshop, Ishikawa, Japan [Online]</li>
-      <li>Thermal state preparation and dynamics of random all-to-all fermionic model (July 17, 2024) - Talk at Massachusetts Institute of Technology (MIT), C2QA meeting, Boston, USA</li>
-      <li>Introduction to tensor networks (29-30 April, 2 May 2024) - University of Pretoria, South Africa</li>
-      <li>Quantum computing for quantum many-body systems (17 April, 2024) - William & Mary, VA, USA</li>
-      <li>Approaches to universal quantum computing for spin and gauge models (16 April, 2024) - University of Iowa</li>
-      <li>Random dense Hamiltonians on current noisy quantum computers (28 March, 2024) - University of Maryland</li>
-      <li>Extracting some Physics with IBM's 127-qubit quantum processor (13 March, 2024) - Jefferson Lab</li>
-      <li>Real-time dynamics of SYK model on a noisy quantum computer (05 March, 2024) - Workshop on 'Toward quantum simulation of gauge/gravity duality and lattice gauge theory', Queen Mary University of London (Online) (<a href="talks/QML_050324.pdf">PDF</a>)</li>
-      <li>SYK model on a noisy quantum computer (06 February, 2024) - Indian Institute of Science (IISc), Bangalore, India (<a href="talks/IISc060224.pdf">PDF</a>)</li>
-      <li>Quantum Computation of the O(3) model using qumodes (02 August, 2023) - Lattice 2023, Fermilab, USA</li>
-      <li>Computation with Quantum Mechanics (June 20, 2023) - Set of two lectures at Quantum Computation Bootcamp, Jefferson Lab, USA</li>
-      <li>Can quantum computation improve our understanding of quantum fields? (June 7, 2023) - Set of two lectures at HUGS 2023 Summer School, Jefferson Lab, USA</li>
-      <li>Non-linear sigma models using quantum computation (May 30, 2023) at C2QA Meeting, New York City, USA</li>
-      <li>Introduction to Quantum Computing methods in Physics (April 27, 2023) at Tata Institute, Mumbai, India (Online) (<a href="talks/TIFR_270423.pdf">PDF</a>)</li>
-      <li>Aspects of Classical and Quantum Computing of Quantum Many-Body Systems (February 10, 2023) at Ashoka University (Online) (<a href="talks/Ashoka_100223.pdf">PDF</a>)</li>
-      <li>Classical computation using tensor networks and quantum computation with qubits and qumodes (November 14, 2022) at Jefferson Lab, USA</li>
-      <li>Application of tensor methods to real-space renormalization and real-time study of field theories (October 31, 2022) at Brookhaven National Lab, USA (Online)</li>
-      <li>New tools for old problems in spin and gauge models on the lattice (October 12, 2022) at IIT Hyderabad, India (Online)</li>
-      <li>Some old problems on the lattice using tensors (August 26, 2022) at NUMSTRINGS 2022 conference at ICTS, India</li>
-      <li>Introduction to Quantum Computation using QISKIT (June 21 and 22, 2022) at Rensselaer Polytechnic Institute, Troy, USA (Online)</li>
-      <li>New approach to continuous spin models in two and three dimensions (May 17, 2022) at APTCP, Pohang, South Korea (Online)</li>
-      <li>Holography with large matrices on the lattice (March 24, 2022) at UNAM, Mexico City, Mexico</li>
-      <li>Large N matrix models using Monte Carlo and Bootstrap (February 22, 2022) at University of Surrey, UK (Online)</li>
-      <li>Introduction to tensor networks and spin systems (January 11, 2022) at Azim Premji University, Bengaluru, India (Online)</li>
-      <li>Tensor networks and spin models (December 7, 2021) - at Indian Institute of Science Education and Research (IISER), Mohali, India (Online) (<a href="talks/IISERM_071221.pdf">PDF</a>)</li>
-      <li>Real-space tensor renormalization for spin models in three dimensions - November 19, 2021 at Perimeter Institute</li>
-      <li>Solving matrix models at large and finite N (June 28 and 29, 2021) - Two lectures for Summer School 2021 at Rensselaer Polytechnic Institute, USA (Online due to COVID-19 pandemic) (<a href="talks/RPI_2021_Lec1_2.pdf">PDF</a>)</li>
-      <li>Holographic gauge theories on the lattice - June 23, 2021 at Dublin Institute for Advanced Studies, Dublin, Ireland (Online via Zoom due to COVID-19 pandemic) (<a href="talks/DIAS_230621.pdf">PDF</a>)</li>
-      <li>Old and new methods for new and old problems in Physics - March 8, 2021 at Indian Institute of Technology (IIT) Madras (Online via Zoom due to COVID-19 pandemic) (<a href="talks/Collo_IITM.pdf">PDF</a>)</li>
-      <li>Probing holographic dualities with lattice supersymmetric Yang-Mills theories - February 25, 2021 at Massachusetts Institute of Technology (Online via Zoom due to COVID-19 pandemic) (<a href="talks/MIT_v2.pdf">PDF</a>) (<a href="http://y2u.be/fO8A18uwYIM">YouTube</a>)</li>
-      <li>New tool for old problems — Tensor network approach to spin models and gauge theories - October 14, 2020 at University of Liverpool, UK (Online via Zoom due to COVID-19 pandemic) (<a href="talks/Seminar_v2.pdf">PDF</a>)</li>
-      <li>Tensor Networks: Algorithm & Applications — June 10 and 11, 2020 – Two lectures [1.5 hours each] for CyberTraining Summer School 2020 at Rensselaer Polytechnic Institute, USA (Online due to COVID-19 pandemic) (<a href="talks/cs2020.pdf">PDF</a>)</li>
-      <li>Holographic aspects of supersymmetric gauge theories – October 4, 2019 - Perimeter Institute</li>
-      <li>Numerical Approaches to Holography — August 28, 2019 - Seminar at Ashoka University, Sonipat, India (<a href="talks/Ashoka280819.pdf">PDF</a>)</li>
-      <li>Numerical Approaches to Holography — August 08, 2019 - Seminar at Indian Institute of Science Education and Research (IISER), Mohali, India</li>
-      <li>Holography, large $N$, and supersymmetry on the lattice — April 02, 2019 - Ph.D. thesis defense (<a href="talks/talk_v1_phd.pdf">PDF</a>)</li>
-      <li>Fundamentals of Quantum Entropy — March 29, 2019</li>
-      <li>Holographic dualities and tensor renormalization group study of gauge theories — March 11, 2019 - Interdisciplinary Quantum Fields and Strings + Tensor Networks Initiative invited talk at Perimeter Institute (<a href="talks/PI_2019.pdf">PDF</a>) (<a href="https://www.perimeterinstitute.ca/videos/interdisciplinary-seminar-holographic-dualities-and-tensor-renormalization-group-study-gauge">PIRSA</a>)</li>
-      <li>Matrix Models — December 7, 2018 - Theory HEP Group talk at Syracuse University</li>
-      <li>Lattice gravity and scalar fields — July 23, 2018 at Annual Lattice Conference 2018, Michigan, USA (<a href="talks/edt.pdf">PDF</a>)</li>
-      <li>Supersymmetry breaking and gauge/gravity duality on the lattice — April 06, 2018 - Lattice beyond Standard Model 2018 at UC Boulder, Colorado (<a href="talks/lbsm18_jha.pdf">PDF</a>)</li>
-      <li>Large $N$ gauge theories — March 09, 2018 - Theory HEP Group talk at Syracuse University</li>
-      <li>Recent results from lattice supersymmetry in $2 \le d < 4$ dimensions — January 31, 2018 - NUMSTRINGS I conference at ICTS, Bangalore (<a href="talks/talk_ICTS_v1.pdf">PDF</a>) (<a href="https://www.youtube.com/watch?v=Zey6DAEiw0c">YouTube</a>)</li>
-      <li>Testing gauge/gravity duality using lattice simulations — July 22, 2017 at Annual Lattice Conference 2017 , Granada, Spain (<a href="talks/lattice2017_rgjha.pdf">PDF</a>)</li>
-      <li>Testing holography through lattice simulations — April 04, 2017 at Quantum Gravity, String theory, and Holography conference at Yukawa Institute for Theoretical Physics, Kyoto, Japan (<a href="talks/kyoto_v1.pdf">PDF</a>)</li>
-      <li>Maximally supersymmetric Yang-Mills and dual gravitational theories — October 07, 2016 - Theory HEP Group talk at Syracuse University</li>
-      <li>Supersymmetry on the lattice — April 17, 2016 at the APS 2016 Meeting, Salt Lake City, Utah, USA </li>
-      <li>Lattice studies of $ \mathcal{N} = (8,8)$ SYM - April 08, 2016 — Theory HEP Group talk at Syracuse University</li>
-    </ol>
-  </div>
-</section>
-
-<!-- ========================= 5. NOTES ========================= -->
-<section class="section wrap" id="notes" data-mood="0.9,0">
-  <div class="rail"><span>05</span></div>
-  <div class="col">
-    <h2 class="reveal">Notes and learning resources</h2>
-
-    <ul class="biglist reveal" style="list-style:square">
-      <li>Notes on path integral approach to quantum mechanics due to Dirac/Feynman (<a href="notes/QMPI_Notes.pdf">read here, last updated: May 2013</a>)</li>
-      <li>Short introduction to large N limit of gauge theories (<a href="notes/largeN.pdf">read here, last updated: November 2017</a>)</li>
-      <li>Introduction to Quantum Computing (<a href="https://arxiv.org/abs/2301.09679"> Check on arXiv </a>)</li>
-      <li>Short review on holographic matrix models + fuzzy spheres (<a href="notes/mm_notes.pdf">read here, last updated: December 2018</a>)</li>
-      <li>Some scratch notes on Machine Learning (<a href="notes/v0_ML.pdf">read here</a>)</li>
-      <li>Some notes on topological field theory (TFT) (<a href="notes/tft_report.pdf">read here, last updated: April 2015</a>)</li>
-      <li>A brief review of lattice supersymmetry (<a href="notes/F2014_rep.pdf">read here, last updated: December 2014</a>)</li>
-      <li>Note on SUSY quantum mechanics (<a href="notes/susy_qm.pdf">read here, last updated: August 2014</a>)</li>
-      <li>Short note on ABJM integrability and 3d SYM (<a href="notes/notes_SGT.pdf">read here, September 2019</a>)</li>
-      <li>Collection of important toy models in physics (<a href="notes/physics_mod.pdf">read here, last updated: June 2025</a>)</li>
-      <li>Tensor network lectures at RPI Summer School (using Python) (<a href="notes/notes_rpi.pdf">read here, last updated: June 2020</a>)</li>
-      <li>Some worked out QFT problems in five parts from PhD days (circa 2015) (<a href="notes/last_qft_set.pdf">1, </a> <a href="notes/set1.pdf"> 2, </a> <a href="notes/set2.pdf"> 3, </a> <a href="notes/set3.pdf"> 4, </a> <a href="notes/set4.pdf"> 5</a>, <a href="notes/QM_QFT.pdf"> 6</a>)</li>
-    </ul>
-  </div>
-</section>
-
-<!-- ========================= 6. ML ========================= -->
-<section class="section wrap" id="ml" data-mood="0.75,0">
-  <div class="rail"><span>06</span></div>
-  <div class="col">
-    <h2 class="reveal">Some other cool stuff</h2>
-
-    <p class="reveal">I am also interested in machine learning (and data analytics), and my
-    current research explores questions regarding the application of ML to problems in quantum
-    physics. Here is a small collection of non-physics sample projects I have done — more on
-    <a href="https://www.github.com/rgjha">GitHub</a>.</p>
-
-    <h3 class="reveal">EDA and data visualization</h3>
-    <p class="reveal">Exploratory Data Analysis is the process of retrieving, processing, and
-    "knowing" the data. The first figure comes from an analysis of my own flight routes since
-    2009 — most of those 14 years were spent traveling between India and where I did my PhD
-    (New York) and postdoc (Toronto). See this page for more related to my flight history.
-    <a href="flights.html"> Tracking travel history using animation 
-
-
-<p class="reveal">The next shows about 1200 years of data predicting the day the cherry
-  blossoms in Kyoto, Japan, inspired by a paper studying the effect of global warming on
-  this annual event. The last compares statistical measures (accuracy, F1 score, precision,
-  recall) across different algorithms. I mostly use Matplotlib, Plotly, and Seaborn, on
-  Jupyter, Google Colab, or GCP.</p>
-
-    <div class="img-row reveal">
-      <img src="gallery/map0.png" alt="Flight routes map">
-      <img src="gallery/cb.png" alt="Kyoto cherry blossom dates over 1200 years">
-      <img src="gallery/compare.png" alt="Comparison of accuracy, F1, precision, recall across algorithms">
-    </div>
-
-    <h3 class="reveal">Natural language processing</h3>
-    <p class="reveal">NLP is the field of data science related to the analysis of text and
-    speech. Below, a snapshot of a project determining whether a message is spam — cleaning
-    data through punctuation removal, stop words, stemming/lemmatization, and tokenization
-    using NLTK and spaCy — and a word cloud of quantum physics papers from the 1990s, built
-    from the arXiv dataset: a short project to bring out the physicist in me.</p>
-    <div class="img-row reveal">
-      <img src="gallery/spam.png" alt="Spam classification data cleaning pipeline">
-      <img src="gallery/phy1.png" alt="Word cloud of 1990s quantum physics arXiv papers">
-    </div>
-
-    <h3 class="reveal">Unsupervised and deep learning</h3>
-    <p class="reveal">One of the most popular unsupervised algorithms is k-means clustering —
-    grouping data points into distinct non-overlapping subgroups, useful for problems like
-    customer segmentation. The first figure shows a five-cluster example for mall customer
-    spending; the choice of k matters, and the elbow method helps make it. The second shows
-    the classic LeNet convolutional architecture — repeating convolution and pooling layers
-    before the dense layer — identifying a hand-drawn "8". The last classifies the
-    single-channel fashion dataset with deep learning models in PyTorch.</p>
-    <div class="img-row reveal">
-      <img src="gallery/kmeans1.png" alt="k-means clustering with five clusters">
-      <img src="gallery/lenet.png" alt="LeNet convolutional network architecture">
-      <img src="gallery/fashion.png" alt="Fashion dataset classification in PyTorch">
-    </div>
-  </div>
-</section>
-
-<!-- ========================= 7. PHOTOS ========================= -->
-<section class="section wrap" id="photos" data-mood="0.6,0.1">
-  <div class="rail"><span>07</span></div>
-  <div class="col">
-    <h2 class="reveal">Around the world</h2>
-
-    <div class="photo-grid reveal">
-      <figure><img src="gallery/Goa.jpg" alt="Sinquerim Beach, Goa, India" loading="lazy"><figcaption>Sinquerim Beach, Goa, India</figcaption></figure>
-      <figure><img src="gallery/Japan1.jpg" alt="Miyajima Island, Japan" loading="lazy"><figcaption>Miyajima Island, Japan</figcaption></figure>
-      <figure><img src="gallery/Greece1.jpg" alt="Athens, Greece" loading="lazy"><figcaption>Athens, Greece</figcaption></figure>
-      <figure><img src="gallery/jaco.jpeg" alt="Jaco, Costa Rica" loading="lazy"><figcaption>Jaco, Costa Rica</figcaption></figure>
-      <figure><img src="gallery/paris.jpeg" alt="Paris" loading="lazy"><figcaption>Paris, France</figcaption></figure>
-      <figure><img src="gallery/london.jpeg" alt="London" loading="lazy"><figcaption>London, United Kingdom</figcaption></figure>
-      <figure><img src="gallery/oxford.jpeg" alt="Oxford" loading="lazy"><figcaption>Oxford, UK</figcaption></figure>
-      <figure><img src="gallery/sfo.jpeg" alt="SFO" loading="lazy"><figcaption>San Francisco, USA</figcaption></figure>
-      <figure><img src="gallery/pitt.jpg" alt="PITT" loading="lazy"><figcaption>Pittsburgh, USA</figcaption></figure>
-      <figure><img src="gallery/seattle.jpeg" alt="SEA" loading="lazy"><figcaption>Seattle, USA</figcaption></figure>
-      <figure><img src="gallery/santo.jpg" alt="Santorini, Greece" loading="lazy"><figcaption>Santorini, Greece</figcaption></figure>
-      <figure><img src="gallery/porto.jpeg" alt="Porto, Portugal" loading="lazy"><figcaption>Porto, Portugal</figcaption></figure>
-      <figure><img src="gallery/chicago.jpeg" alt="Chicago, USA" loading="lazy"><figcaption>Chicago, USA</figcaption></figure>
-      <figure><img src="gallery/dublin.jpeg" alt="Dublin, Ireland" loading="lazy"><figcaption>Dublin, Ireland</figcaption></figure>
-      <figure><img src="gallery/mbay.jpeg" alt="Maracas Bay, Trinidad and Tobago" loading="lazy"><figcaption>Maracas Bay, Trinidad and Tobago</figcaption></figure>
-      <figure><img src="gallery/mal.jpeg" alt="Maldives" loading="lazy"><figcaption>Maldives</figcaption></figure>
-      <figure><img src="gallery/NYC1.jpg" alt="New York City, USA" loading="lazy"><figcaption>New York City, USA</figcaption></figure>
-      <figure><img src="gallery/Prague.jpg" alt="Prague, Czech Republic" loading="lazy"><figcaption>Prague, Czech Republic</figcaption></figure>
-      <figure><img src="gallery/Lagos1.jpg" alt="Lagos, Portugal" loading="lazy"><figcaption>Lagos, Portugal</figcaption></figure>
-      <figure><img src="gallery/Boulder.jpg" alt="Boulder, USA" loading="lazy"><figcaption>Boulder, USA</figcaption></figure>
-      <figure><img src="gallery/NYS.jpg" alt="Whiteface Mountains, USA" loading="lazy"><figcaption>Whiteface Mountains, USA</figcaption></figure>
-    </div>
-  </div>
-</section>
+  </footer>
 
 </main>
 </div>
 
-<a href="https://info.flagcounter.com/uR2Y"><img src="https://s01.flagcounter.com/countxl/uR2Y/bg_8AD4FF/txt_000000/border_CCCCCC/columns_4/maxflags_20/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
-
 <script src="vendor/katex/katex.min.js"></script>
 <script src="vendor/katex/auto-render.min.js"></script>
-<script src="js/plane.js"></script>
+<script src="js/field.js"></script>
 <script src="js/site.js"></script>
 </body>
 </html>
