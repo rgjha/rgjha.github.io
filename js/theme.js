@@ -38,7 +38,9 @@
     }
   }
 
+  var mine = null;   // the theme this script chose; anything else that sets the attribute is undone
   function apply(t, save) {
+    mine = t;
     root.setAttribute("data-theme", t);
     paintMeta(t);
     syncButtons(t);
@@ -69,6 +71,18 @@
   }
 
   apply(initial(), false);
+
+  /* Some hosts (an embedding viewer, a browser extension) set data-theme on
+     <html> themselves. Keep the visitor's choice, or the default, instead. */
+  if ("MutationObserver" in window) {
+    new MutationObserver(function () {
+      var v = root.getAttribute("data-theme");
+      if (!mine || v === mine) return;
+      // the page's own switch (publications, flights) saves the new choice in the same click: accept it
+      if ((v === "light" || v === "dark") && stored() === v) { mine = v; paintMeta(v); syncButtons(v); return; }
+      root.setAttribute("data-theme", mine);
+    }).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+  }
 
   /* "js" lets the stylesheet hide things that will animate in. If the page
      script never gets to start the entrance, show everything after 3.5 s. */

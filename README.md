@@ -41,6 +41,7 @@ setting instead. The colours live in CSS variables at the top of
 - `css/site.css`, `css/fonts.css`: styles for index, cv and story
 - `js/theme.js`: theme switch (all pages)
 - `js/field.js`: the animated lattice behind index, cv and story
+- `js/glyphs.js`: the physics drawings beside the name on index (tensor, |ψ⟩, GHZ circuit, NQS, proton, plaquette, formulas); their positions are the `.c-*` rules in `css/site.css`
 - `js/site.js`: list numbering and filters, "show all", photo viewer, section highlighting
 - `fonts/`: self-hosted Source Serif 4 and IBM Plex Sans (also used by publications.html and flights.html)
 - `gallery/web/`: web-sized photos made by `_tools/make_web_images.py`

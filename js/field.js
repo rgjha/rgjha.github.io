@@ -21,10 +21,11 @@
   var W = 0, H = 0, dpr = 1, cell = 28, ox = 0;
   var dot = [152, 163, 187], hot = [255, 184, 51];
   var ripples = [];                 // {x, y (document coords), t0, amp, speed, width, life}
-  var ptr = { x: -9999, y: -9999, a: 0, target: 0, last: 0 };
+  var ptr = { x: -9999, y: -9999, a: 0, target: 0, last: 0, inside: false };
   var heroVisible = false, heroEl = null, nextIdle = performance.now() + 4000;
   var raf = 0, running = false;
   var LEVELS = 10;
+  var layers = [];                  // extra drawings on the lattice (see glyphs.js)
 
   function readColors() {
     var cs = getComputedStyle(root);
@@ -55,9 +56,10 @@
 
   function excitation(x, y, sy, now) {
     var e = 0, i, r, dx, dy, d2, front, s, k;
-    if (ptr.a > 0.004) {
+    var pa = ptr.a * (1 - (ptr.damp || 0));   // muted while a drawing (glyphs.js) is lit
+    if (pa > 0.004) {
       dx = x - ptr.x; dy = y - ptr.y; d2 = dx * dx + dy * dy;
-      if (d2 < 48000) e += ptr.a * 0.85 * Math.exp(-d2 / 7200);
+      if (d2 < 48000) e += pa * 0.85 * Math.exp(-d2 / 7200);
     }
     for (i = 0; i < ripples.length; i++) {
       r = ripples[i];
@@ -107,7 +109,12 @@
     ctx.fillStyle = "rgba(" + mix(0) + "," + base + ")"; ctx.fill(fine);
     ctx.fillStyle = "rgba(" + mix(0) + "," + baseBig + ")"; ctx.fill(coarse);
 
-    if (!anim) return;
+    if (anim) drawExcited(grid, buckets, cols, rows, y0, r0, base);
+    for (var q = 0; q < layers.length; q++) layers[q].draw(ctx, now, sy, W, H);
+  }
+
+  function drawExcited(grid, buckets, cols, rows, y0, r0, base) {
+    var i, j, l;
 
     // links between neighbouring excited sites, grouped by strength
     var links = [], used = [];
@@ -181,6 +188,7 @@
     }
     draw(now);
     var alive = ripples.length > 0 || ptr.a > 0.004 || (!quiet && heroVisible);
+    for (var q = 0; q < layers.length && !alive; q++) if (layers[q].active(now)) alive = true;
     if (alive && !document.hidden) raf = requestAnimationFrame(tick); else running = false;
   }
 
@@ -202,10 +210,11 @@
   if (!reduced) {
     window.addEventListener("pointermove", function (e) {
       if (e.pointerType === "touch") return;
-      ptr.x = e.clientX; ptr.y = e.clientY; ptr.target = 1; ptr.last = performance.now();
+      ptr.x = e.clientX; ptr.y = e.clientY; ptr.target = 1; ptr.last = performance.now(); ptr.inside = true;
       start();
     }, { passive: true });
-    document.addEventListener("pointerleave", function () { ptr.target = 0; });
+    document.addEventListener("pointerleave", function () { ptr.target = 0; ptr.inside = false; });
+    document.documentElement.addEventListener("mouseleave", function () { ptr.target = 0; ptr.inside = false; start(); });
     window.addEventListener("pointerdown", function (e) {
       if (e.target.closest && e.target.closest("input, textarea, select, .lightbox")) return;
       pulse(e.clientX, e.clientY, { amp: 0.95, speed: 300, width: 22, life: 2.2 });
@@ -221,6 +230,16 @@
   }
 
   window.Field = {
+    pointer: ptr,
+    reduced: reduced,
+    addLayer: function (l) { layers.push(l); draw(performance.now()); },
+    redraw: function () { if (!running) draw(performance.now()); },
+    wake: start,
+    rippleAt: function (x, y) {   // ripple strength at a viewport point, pointer glow excluded
+      var a = ptr.a; ptr.a = 0;
+      var v = excitation(x, y, window.scrollY || 0, performance.now());
+      ptr.a = a; return v;
+    },
     pulse: pulse,
     heroPulse: function () { nextIdle = performance.now() + 5600; heroPulse({ amp: 1, speed: 240, width: 22, life: 2.6 }); }
   };

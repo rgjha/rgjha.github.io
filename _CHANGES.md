@@ -8,6 +8,13 @@
 - Light/dark switch at the top of **every** page (index, cv, story, publications, flights, all three outreach explainers). One saved choice (`localStorage['rgjha-theme']`) is shared across pages. Default is dark; set `FOLLOW_OS = true` in `js/theme.js` to follow the visitor's OS setting instead.
 - `cv.html` and `story.html` share the stylesheet with index, so they now match the new look.
 
+## Physics drawings on the lattice (js/glyphs.js)
+- Seven drawings sit in a cluster beside the name, drawn on the same canvas as the lattice: rank-6 tensor (centre), |ψ⟩ amplitudes, GHZ circuit, neural quantum state (RBM), proton (uud), plaquette, and the S_A / M₂ formulas.
+- Visible at rest; light up when the pointer comes near (quarks take colours and swap, the circuit runs, the plaquette loop cycles, the formulas show GHZ values). Tap on phones. On load they light once in sequence from the tensor outward.
+- Hero starts right under the top bar; the Positions / Find me / Contact card is now a strip under the name.
+- Fixed: the About portrait was being stretched tall by its height attribute.
+- The theme switch now ignores pages or viewers that try to set the theme from outside (the claude.ai preview did this).
+
 ## Counters (unchanged)
 - GoatCounter script kept on index, cv and story; Flag Counter image kept (now in the footer of index); visitor badges on the explainers untouched.
 
