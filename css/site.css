@@ -221,16 +221,15 @@ a.pill:hover, button.pill:hover { color: var(--gold); border-color: var(--gold);
   margin: 0 0 14px;
 }
 .hero h1 {
-  font: 700 clamp(52px, 9.2vw, 128px)/.94 var(--serif);
-  font-optical-sizing: auto;
-  letter-spacing: -.025em;
+  font: 600 clamp(48px, 8.2vw, 116px)/.96 var(--sans);
+  letter-spacing: -.035em;
   margin: 0 0 24px;
   text-shadow: 0 2px 34px var(--bg);
 }
 .hero h1 .ln { display: block; overflow: hidden; padding-bottom: .06em; margin-bottom: -.06em; }
 .hero h1 .ln > span { display: inline-block; }
 .hero .lede {
-  font: clamp(18px, 1.6vw, 21px)/1.5 var(--serif); max-width: 36ch; margin: 0 0 22px;
+  font: 500 clamp(17px, 1.5vw, 20px)/1.5 var(--sans); max-width: 38ch; margin: 0 0 22px;
   color: var(--ink); text-shadow: 0 1px 18px var(--bg);
 }
 .hero .go { display: flex; flex-wrap: wrap; gap: 10px; }
