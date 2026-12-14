@@ -8,6 +8,9 @@
      nqs        restricted Boltzmann machine: signals rise to ψ_θ, spins flip
      plaquette  lattice links: Wilson loops U_□ light up in turn
      formulas   von Neumann entropy and stabilizer Rényi entropy, with GHZ values
+     bloch      Bloch sphere: the state vector precesses about z
+     scatter    two particles colliding in spacetime, after Fig. 1 of arXiv:2411.13645:
+                elastic, resonance and inelastic in turn
    Place one with <i class="glyph" data-glyph="NAME" aria-hidden="true"></i>;
    the element's box (set in CSS) is where it is drawn. Needs field.js. */
 (function () {
@@ -266,6 +269,138 @@
       c.fillStyle = rgba(hot, 0.95 * e);
       rich(c, 0, 96, [["GHZ:  ", "r"], ["S", "i"], ["A", "isub"], [" = ln 2,   ", "r"], ["M", "i"], ["2", "sub"], [" = 0", "r"]], 14, "left");
     }
+  } };
+
+  /* Bloch sphere ---------------------------------------------------------------- */
+  G.bloch = { w: 190, h: 196, draw: function (c, e, t, st) {
+    var cx = 95, cy = 100, R = 64, az = 0.52, el = 0.33;
+    var Rv = [-Math.sin(az), Math.cos(az), 0];
+    var Uv = [-Math.sin(el) * Math.cos(az), -Math.sin(el) * Math.sin(az), Math.cos(el)];
+    var Dv = [Math.cos(el) * Math.cos(az), Math.cos(el) * Math.sin(az), Math.sin(el)];
+    function P(x, y, z) {   // screen x, screen y, depth (> 0 faces the viewer)
+      return [cx + R * (x * Rv[0] + y * Rv[1] + z * Rv[2]), cy - R * (x * Uv[0] + y * Uv[1] + z * Uv[2]), x * Dv[0] + y * Dv[1] + z * Dv[2]];
+    }
+    function ring(z, r, styleFront, styleBack, width) {   // circle of latitude at height z
+      var pts = [];
+      for (var k = 0; k <= 72; k++) { var a = k / 72 * 6.2832; pts.push(P(r * Math.cos(a), r * Math.sin(a), z)); }
+      for (var pass = 0; pass < 2; pass++) {
+        c.beginPath(); var open = false;
+        for (k = 0; k < pts.length; k++) {
+          var front = pts[k][2] >= 0;
+          if (front === (pass === 1)) { if (!open) { c.moveTo(pts[k][0], pts[k][1]); open = true; } else c.lineTo(pts[k][0], pts[k][1]); }
+          else open = false;
+        }
+        c.lineWidth = width; c.setLineDash(pass ? [] : [3, 3]); c.strokeStyle = pass ? styleFront : styleBack; c.stroke();
+      }
+      c.setLineDash([]);
+    }
+    if (st.lt == null) { st.lt = t; st.phi = 0.75; }
+    var dt = Math.min(0.05, Math.max(0, t - st.lt)); st.lt = t;
+    st.phi += dt * 1.7 * e;   // precession about z while lit
+    var th = 0.95, ph = st.phi;
+    if (e > 0.02) {
+      var gr = c.createRadialGradient(cx - R * 0.35, cy - R * 0.4, R * 0.1, cx, cy, R);
+      gr.addColorStop(0, rgba(hot, 0.12 * e)); gr.addColorStop(1, rgba(hot, 0.02 * e));
+      c.fillStyle = gr; circle(c, cx, cy, R); c.fill();
+    }
+    circle(c, cx, cy, R); c.lineWidth = 1.5; c.strokeStyle = col(e * 0.4, 0.36, 0.8); c.stroke();
+    ring(0, 1, col(e * 0.3, 0.3, 0.65), col(e * 0.3, 0.16, 0.4), 1.2);                 // equator
+    if (e > 0.02) ring(Math.cos(th), Math.sin(th), rgba(hot, 0.6 * e), rgba(hot, 0.28 * e), 1.3);   // latitude traced by the precession
+    // axes
+    var o = P(0, 0, 0), zt = P(0, 0, 1.14), zb = P(0, 0, -1.14), xa = P(1.3, 0, 0), ya = P(0, 1.32, 0);
+    c.lineWidth = 1.1; c.strokeStyle = col(e * 0.3, 0.3, 0.6); c.setLineDash([2, 3]);
+    seg(c, zb[0], zb[1], zt[0], zt[1]); c.setLineDash([]);
+    seg(c, o[0], o[1], xa[0], xa[1]); seg(c, o[0], o[1], ya[0], ya[1]);
+    c.fillStyle = col(e * 0.5, 0.42, 0.92);
+    var l0 = P(0, 0, 1.34), l1 = P(0, 0, -1.4), lx = P(1.48, 0, 0), ly = P(0, 1.5, 0);
+    rich(c, l0[0], l0[1] + 2, [["|0⟩", "r"]], 14, "center");
+    rich(c, l1[0], l1[1] + 8, [["|1⟩", "r"]], 14, "center");
+    rich(c, lx[0], lx[1] + 6, [["x", "i"]], 13, "center");
+    rich(c, ya[0] + 9, ya[1] + 4, [["y", "i"]], 13, "center");
+    // state vector, its shadow on the equator plane, and the tip
+    var sx = Math.sin(th) * Math.cos(ph), sy = Math.sin(th) * Math.sin(ph), sz = Math.cos(th);
+    var tip = P(sx, sy, sz), foot = P(sx, sy, 0);
+    if (e > 0.02) {
+      c.setLineDash([2, 3]); c.lineWidth = 1; c.strokeStyle = rgba(hot, 0.55 * e);
+      seg(c, o[0], o[1], foot[0], foot[1]); seg(c, foot[0], foot[1], tip[0], tip[1]); c.setLineDash([]);
+    }
+    c.lineWidth = 2.2; c.lineCap = "round"; c.strokeStyle = col(e, 0.5, 1);
+    seg(c, o[0], o[1], tip[0], tip[1]);
+    var ang = Math.atan2(tip[1] - o[1], tip[0] - o[0]), hl = 8;
+    c.beginPath();
+    c.moveTo(tip[0], tip[1]); c.lineTo(tip[0] - hl * Math.cos(ang - 0.42), tip[1] - hl * Math.sin(ang - 0.42));
+    c.moveTo(tip[0], tip[1]); c.lineTo(tip[0] - hl * Math.cos(ang + 0.42), tip[1] - hl * Math.sin(ang + 0.42));
+    c.stroke();
+    if (e > 0.02) {
+      var g2 = c.createRadialGradient(tip[0], tip[1], 0, tip[0], tip[1], 9);
+      g2.addColorStop(0, rgba(hot, 0.9 * e)); g2.addColorStop(1, rgba(hot, 0));
+      c.fillStyle = g2; circle(c, tip[0], tip[1], 9); c.fill();
+    }
+    c.fillStyle = col(e * 0.5, 0.4, 0.9); circle(c, o[0], o[1], 2.2); c.fill();
+    c.fillStyle = col(e, 0.45, 1);
+    var lab = P(sx * 1.32, sy * 1.32, sz * 1.32);
+    rich(c, lab[0] + 4, lab[1] + 2, [["|ψ⟩", "i"]], 15, "center");
+  } };
+
+  /* scattering in spacetime (after Fig. 1 of arXiv:2411.13645) -------------------- */
+  var INF = [[0, 0, 4], [87, 16, 110], [188, 55, 84], [249, 142, 9], [252, 255, 164]];   // inferno-like
+  G.scatter = { w: 200, h: 196, draw: function (c, e, t, st) {
+    var x0 = 28, x1 = 194, y0 = 10, y1 = 164, xc = (x0 + x1) / 2, yc = (y0 + y1) / 2 + 6, m = 16;
+    if (st.lt == null) { st.lt = t; st.clock = 0; }
+    var dt = Math.min(0.05, Math.max(0, t - st.lt)); st.lt = t;
+    if (e > 0.05) st.clock += dt; else st.clock = 0;
+    var CYC = 2.9, k = Math.floor(st.clock / CYC) % 3, f = Math.min(1, (st.clock % CYC) / 2.2);
+    var yt = y1 - f * (y1 - y0);   // the present: everything below it has happened
+    // frame, and the black plot area of the figure when lit
+    if (e > 0.02) { c.fillStyle = "rgba(0,0,4," + (0.9 * e).toFixed(3) + ")"; c.fillRect(x0, y0, x1 - x0, y1 - y0); }
+    c.lineWidth = 1.1; c.strokeStyle = col(e * 0.3, 0.3, 0.6); c.strokeRect(x0, y0, x1 - x0, y1 - y0);
+    c.fillStyle = col(e * 0.4, 0.42, 0.85);
+    c.font = "500 10.5px " + SANS; c.textAlign = "center";
+    c.fillText("lattice position", xc, y1 + 15);
+    c.save(); c.translate(x0 - 9, (y0 + y1) / 2); c.rotate(-Math.PI / 2); c.fillText("time", 0, 0); c.restore();
+    c.textAlign = "start";
+    // the tracks of each process: [x from, y from, x to, y to, strength]
+    var inA = [[x0 + m, y1, xc, yc, 1], [x1 - m, y1, xc, yc, 1]];
+    var proc = [
+      [[xc, yc, x0 + m, y0, 1], [xc, yc, x1 - m, y0, 1]],                                             // elastic
+      [[xc, yc, xc, yc - 36, 1.15], [xc, yc - 30, x0 + m + 18, y0, 0.75], [xc, yc - 30, x1 - m - 18, y0, 0.75], [xc, yc - 30, xc - 40, y0, 0.35], [xc, yc - 30, xc + 40, y0, 0.35]],   // resonance
+      [[xc, yc, x0 + m, y0, 0.85], [xc, yc, x1 - m, y0, 0.85], [xc, yc, xc - 36, y0, 0.45], [xc, yc, xc + 36, y0, 0.45]]   // inelastic
+    ];
+    // at rest: the elastic X, faint
+    if (e < 0.98) {
+      c.lineWidth = 1.6; c.lineCap = "round"; c.strokeStyle = col(0, 0.36 * (1 - e), 0.36 * (1 - e));
+      inA.concat(proc[0]).forEach(function (s) { seg(c, s[0], s[1], s[2], s[3]); });
+    }
+    if (e < 0.02) return;
+    var tracks = inA.concat(proc[k]);
+    c.save();
+    c.beginPath(); c.rect(x0, yt, x1 - x0, y1 - yt); c.clip();
+    c.lineCap = "round";
+    [[11, 1, 0.55], [6, 3, 0.8], [2.4, 4, 1]].forEach(function (L) {   // glow: purple, orange, yellow core
+      tracks.forEach(function (s) {
+        c.lineWidth = L[0] * (0.6 + 0.4 * s[4]);
+        c.strokeStyle = rgba(INF[L[1]], Math.min(1, L[2] * e * s[4]));
+        seg(c, s[0], s[1], s[2], s[3]);
+      });
+    });
+    if (yt < yc) {   // the collision itself stays bright
+      var g = c.createRadialGradient(xc, yc, 0, xc, yc, k === 1 ? 18 : 13);
+      g.addColorStop(0, rgba(INF[4], e)); g.addColorStop(0.5, rgba(INF[3], 0.7 * e)); g.addColorStop(1, rgba(INF[1], 0));
+      c.fillStyle = g; circle(c, xc, yc, k === 1 ? 18 : 13); c.fill();
+    }
+    c.restore();
+    // wave packets at the present time
+    if (f < 1) tracks.forEach(function (s) {
+      var lo = Math.min(s[1], s[3]), hi = Math.max(s[1], s[3]);
+      if (yt < lo || yt > hi || s[1] === s[3]) return;
+      var u = (yt - s[1]) / (s[3] - s[1]), px = s[0] + (s[2] - s[0]) * u;
+      var g3 = c.createRadialGradient(px, yt, 0, px, yt, 9);
+      g3.addColorStop(0, rgba(INF[4], 0.95 * e * s[4])); g3.addColorStop(1, rgba(INF[3], 0));
+      c.fillStyle = g3; circle(c, px, yt, 9); c.fill();
+    });
+    c.fillStyle = rgba(INF[4], 0.9 * e); c.font = "500 10.5px " + SANS; c.textAlign = "right";
+    c.fillText(["elastic", "resonance", "inelastic"][k], x1 - 5, y0 + 13);
+    c.textAlign = "start";
   } };
 
   /* placement, pointer proximity, drawing ------------------------------------------ */
