@@ -11,6 +11,7 @@
      bloch      Bloch sphere: the state vector precesses about z
      scatter    two particles colliding in spacetime, after Fig. 1 of arXiv:2411.13645:
                 elastic, resonance and inelastic in turn
+     bkt        XY spins on a square lattice: a vortex-antivortex pair unbinds at T_BKT
    Place one with <i class="glyph" data-glyph="NAME" aria-hidden="true"></i>;
    the element's box (set in CSS) is where it is drawn. Needs field.js. */
 (function () {
@@ -57,13 +58,17 @@
     var widths = parts.map(function (p, i) { c.font = fonts[i]; return c.measureText(p[0]).width; });
     var total = widths.reduce(function (a, b) { return a + b; }, 0);
     var cx = align === "center" ? x - total / 2 : align === "right" ? x - total : x;
+    var keep = c.textAlign;
+    c.textAlign = "left";   // parts are placed one after another from the left
     parts.forEach(function (p, i) {
       c.font = fonts[i];
       var dy = p[1] === "sub" || p[1] === "isub" ? size * 0.28 : p[1] === "sup" ? -size * 0.4 : 0;
       c.fillText(p[0], cx, y + dy);
       cx += widths[i];
     });
+    c.textAlign = keep;
   }
+  function seeded(seed) { return function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }; }
   function circle(c, x, y, r) { c.beginPath(); c.arc(x, y, r, 0, 6.2832); }
   function seg(c, x1, y1, x2, y2) { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); }
 
@@ -167,7 +172,7 @@
 
   /* proton ------------------------------------------------------------------- */
   var QPOS = [[95, 46], [55, 118], [135, 118]], QF = ["u", "u", "d"], PAIRS = [[0, 1], [1, 2], [2, 0]];
-  G.proton = { w: 190, h: 176, draw: function (c, e, t, st) {
+  G.proton = { w: 190, h: 198, draw: function (c, e, t, st) {
     if (!st.col) { st.col = ["r", "g", "b"]; st.last = 0; st.flash = -1; st.ft = 0; }
     if (e > 0.45 && t - st.last > 0.8) {
       var i = Math.floor(Math.random() * 3), pr = PAIRS[i], tmp = st.col[pr[0]];
@@ -193,8 +198,10 @@
       c.fillStyle = "rgba(" + mixc(dot, inkDark, e) + "," + (0.55 + 0.45 * e).toFixed(2) + ")";
       c.font = "italic 600 15px " + SERIF; c.textAlign = "center"; c.fillText(QF[i], q[0], q[1] + 5);
     });
-    c.fillStyle = col(e * 0.5, 0, 0.85); c.font = "12px " + SANS;
-    if (e > 0.02) c.fillText("uud, Q = +1", 95, 174);
+    if (e > 0.02) {   // below the dashed outline
+      c.fillStyle = col(e * 0.7, 0, 1);
+      rich(c, 95, 192, [["uud,  ", "r"], ["Q", "i"], [" = +1", "r"]], 15, "center");
+    }
     c.textAlign = "start";
   } };
 
@@ -401,6 +408,53 @@
     c.fillStyle = rgba(INF[4], 0.9 * e); c.font = "500 10.5px " + SANS; c.textAlign = "right";
     c.fillText(["elastic", "resonance", "inelastic"][k], x1 - 5, y0 + 13);
     c.textAlign = "start";
+  } };
+
+  /* BKT: XY spins on a square lattice, a vortex-antivortex pair unbinding ---------- */
+  var BKT_NOISE = (function () { var r = seeded(11), a = []; for (var i = 0; i < 49; i++) a.push([r() * 6.2832, 0.6 + r() * 0.8]); return a; })();
+  G.bkt = { w: 190, h: 204, draw: function (c, e, t, st) {
+    var n = 7, sp = 24, ox = 23, oy = 16, cy = oy + 2.5 * sp;   // the pair sits in the middle row of plaquettes
+    if (st.lt == null) { st.lt = t; st.clock = 0; }
+    var dt = Math.min(0.05, Math.max(0, t - st.lt)); st.lt = t;
+    if (e > 0.05) st.clock += dt; else st.clock = 0;
+    // separation: bound (one lattice spacing) at rest; while lit it opens up and closes again
+    var u = e > 0.05 ? 0.5 - 0.5 * Math.cos(st.clock * 1.5) : 0;
+    var d = sp * (1 + 3 * u), xc = ox + 3 * sp;
+    var vp = [xc - d / 2, cy], vm = [xc + d / 2, cy];
+    var amp = 0.12 + 0.3 * e * u;   // thermal wobble grows as the pair unbinds
+    c.lineCap = "round"; c.lineJoin = "round";
+    // faint lattice
+    c.lineWidth = 1; c.strokeStyle = col(0, 0.12, 0.12);
+    for (var i = 0; i < n; i++) { seg(c, ox + i * sp, oy, ox + i * sp, oy + (n - 1) * sp); seg(c, ox, oy + i * sp, ox + (n - 1) * sp, oy + i * sp); }
+    for (i = 0; i < n; i++) for (var j = 0; j < n; j++) {
+      var x = ox + i * sp, y = oy + j * sp;
+      var th = Math.atan2(y - vp[1], x - vp[0]) - Math.atan2(y - vm[1], x - vm[0]);   // winding +1 at vp, -1 at vm
+      var nz = BKT_NOISE[i * n + j];
+      th += amp * Math.sin(nz[0] + t * nz[1] * (e > 0.05 ? 2.2 : 0));
+      var near = Math.min(Math.hypot(x - vp[0], y - vp[1]), Math.hypot(x - vm[0], y - vm[1]));
+      var glow = e * Math.max(0, 1 - near / 46);
+      var L = 8, ax = Math.cos(th) * L, ay = Math.sin(th) * L;
+      c.lineWidth = 1.7; c.strokeStyle = col(Math.max(glow, e * 0.35), 0.4, 1);
+      c.beginPath(); c.moveTo(x - ax, y - ay); c.lineTo(x + ax, y + ay);
+      var hx = x + ax, hy = y + ay, a1 = th + Math.PI - 0.5, a2 = th + Math.PI + 0.5;
+      c.moveTo(hx, hy); c.lineTo(hx + 4.2 * Math.cos(a1), hy + 4.2 * Math.sin(a1));
+      c.moveTo(hx, hy); c.lineTo(hx + 4.2 * Math.cos(a2), hy + 4.2 * Math.sin(a2));
+      c.stroke();
+    }
+    if (e > 0.02) {   // the two defects
+      [[vp, hot, "+1"], [vm, qc.b, "−1"]].forEach(function (v) {
+        circle(c, v[0][0], v[0][1], 6.5);
+        c.fillStyle = rgba(v[1], 0.25 * e); c.fill();
+        c.lineWidth = 1.6; c.strokeStyle = rgba(v[1], 0.95 * e); c.stroke();
+        c.fillStyle = rgba(v[1], e); c.font = "600 10px " + SANS; c.textAlign = "center";
+        c.fillText(v[2], v[0][0], v[0][1] - 10);
+      });
+      c.fillStyle = col(1, 0, 0.9 * e); c.font = "500 11px " + SANS; c.textAlign = "right";
+      c.fillText(u < 0.35 ? "bound pair" : "free vortices", ox + (n - 1) * sp + 6, oy + (n - 1) * sp + 19);
+      c.textAlign = "start";
+    }
+    c.fillStyle = col(e * 0.5, 0.42, 0.95);
+    rich(c, ox - 4, oy + (n - 1) * sp + 34, [["T", "i"], ["BKT", "sub"], [" ≈ 0.893 ", "r"], ["J", "i"]], 14, "left");
   } };
 
   /* placement, pointer proximity, drawing ------------------------------------------ */

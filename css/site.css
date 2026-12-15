@@ -281,24 +281,26 @@ a.pill:hover, button.pill:hover { color: var(--gold); border-color: var(--gold);
 
 /* background drawings (js/glyphs.js draws them on the lattice canvas), clustered in the hero */
 .hero { position: relative; }
-.constellation { position: relative; width: 100%; max-width: 560px; aspect-ratio: 540 / 600; justify-self: end; }
+.constellation { position: relative; width: 100%; max-width: 560px; aspect-ratio: 540 / 620; justify-self: end; }
 .glyph { position: absolute; display: block; pointer-events: none; visibility: hidden; }
-.c-ket       { left: 0;   top: 2%;  width: 30%; }
-.c-bloch     { left: 35%; top: 0;   width: 29%; }
-.c-ghz       { left: 67%; top: 3%;  width: 33%; }
-.c-proton    { left: 0;   top: 37%; width: 27%; }
-.c-tensor    { left: 29%; top: 32%; width: 42%; }
-.c-nqs       { left: 73%; top: 37%; width: 27%; }
-.c-plaquette { left: 2%;  top: 72%; width: 27%; }
-.c-scatter   { left: 33%; top: 70%; width: 30%; }
-.c-formulas  { left: 64%; top: 79%; width: 36%; }
+.c-ket       { left: 0;   top: 1.6%; width: 30%; }
+.c-bloch     { left: 35%; top: 0;    width: 29%; }
+.c-ghz       { left: 67%; top: 2%;   width: 33%; }
+.c-formulas  { left: 65%; top: 24%;  width: 35%; }
+.c-proton    { left: 0;   top: 35%;  width: 27%; }
+.c-tensor    { left: 29%; top: 36%;  width: 42%; }
+.c-nqs       { left: 73%; top: 42%;  width: 27%; }
+.c-plaquette { left: 2%;  top: 70%;  width: 27%; }
+.c-scatter   { left: 33%; top: 72.5%; width: 30%; }
+.c-bkt       { left: 68%; top: 67%;  width: 32%; }
 @media (max-width: 700px) { .hero-grid { grid-template-columns: minmax(0, 1fr); } .constellation { justify-self: start; margin-top: 8px; } }
 /* phones: a two-column arrangement, tensor on top */
 @media (max-width: 560px) {
   .constellation { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px 16px; aspect-ratio: auto; max-width: none; }
   .glyph { position: static; width: 100%; min-width: 0; }
   .c-tensor { grid-column: 1 / -1; width: 56%; justify-self: center; }
-  .c-formulas { align-self: center; }
+  .c-ghz, .c-formulas { grid-column: 1 / -1; width: 74%; justify-self: center; }
+  .c-bkt { grid-column: 1 / -1; width: 58%; justify-self: center; }
 }
 .sec-head h2 {
   font: 700 clamp(28px, 2.9vw, 38px)/1.08 var(--serif); letter-spacing: -.012em;
